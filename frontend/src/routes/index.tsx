@@ -281,6 +281,12 @@ function Index() {
  Your browser does not support the video tag.
  </video>
  </div>
+  <Link
+    to="/doorstep-phone-service-video"
+    className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-brand hover:text-brand-ink transition-colors focus-ring rounded-md"
+  >
+    Watch how doorstep phone handoff works <ArrowRight className="h-4 w-4" aria-hidden="true" />
+  </Link>
  </div>
  </div>
  </div>

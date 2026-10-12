@@ -58,6 +58,7 @@ export function SiteFooter() {
           <div className="flex flex-col gap-3">
             <h4 className="text-[13px] font-bold uppercase tracking-wider text-white mb-2">Repair Services</h4>
             <Link to="/doorstep-mobile-repair" className="text-[14px] text-brand-tint/70 hover:text-white transition py-1 inline-block focus-ring">Doorstep Repair</Link>
+            <Link to="/doorstep-phone-service-video" className="text-[14px] text-brand-tint/70 hover:text-white transition py-1 inline-block focus-ring">Watch Doorstep Service Video</Link>
             <Link to="/mobile-repair-mumbai" className="text-[14px] text-brand-tint/70 hover:text-white transition py-1 inline-block focus-ring">Mumbai Service Hub</Link>
             <Link to="/dead-phone-repair" className="text-[14px] text-brand-tint/70 hover:text-white transition py-1 inline-block focus-ring">Dead Phone Repair</Link>
             <Link to="/screen-repair" className="text-[14px] text-brand-tint/70 hover:text-white transition py-1 inline-block focus-ring">Screen Replacement</Link>
