@@ -295,10 +295,12 @@ function ContactPage() {
  </div>
 
  <div>
- <label className="block text-xs font-semibold text-ink mb-1">
+ <label htmlFor="contact-category" className="block text-xs font-semibold text-ink mb-1">
  Inquiry Category
  </label>
  <select
+ id="contact-category"
+ aria-label="Inquiry Category"
  value={serviceType}
  onChange={(e) => setServiceType(e.target.value)}
  className="w-full px-4 py-2.5 rounded-xl bg-white border border-line text-ink text-sm focus:outline-none focus:border-brand"

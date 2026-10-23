@@ -84,7 +84,7 @@ export function DiagnosticWizard() {
             <Cpu className="h-4 w-4" />
             Dead Phone Diagnostic
           </div>
-          <h3 className="text-2xl md:text-3xl font-bold mt-4 text-ink">Repair Troubleshooter</h3>
+          <h2 className="text-2xl md:text-3xl font-bold mt-4 text-ink">Repair Troubleshooter</h2>
           <p className="text-[15px] text-muted mt-2 max-w-xl leading-relaxed">
             Answer 3 quick sensory questions to calculate your device's repair probability.
           </p>
@@ -102,13 +102,16 @@ export function DiagnosticWizard() {
           <div className="animate-in fade-in slide-in-from-right-4 duration-300">
             <div className="h-2 w-full rounded-full bg-line overflow-hidden mb-8">
               <div
-                style={{ width: `${((currentStep + 1) / QUESTIONS.length) * 100}%` }}
-                className="h-full bg-brand transition-all duration-500 ease-out"
+                style={{
+                  transform: `scaleX(${(currentStep + 1) / QUESTIONS.length})`,
+                  transformOrigin: "left",
+                }}
+                className="h-full w-full bg-brand transition-transform duration-500 ease-out"
               />
             </div>
 
             <div className="mb-8">
-              <h4 className="text-2xl sm:text-3xl font-black text-ink leading-tight">{currentQ.title}</h4>
+              <h3 className="text-2xl sm:text-3xl font-black text-ink leading-tight">{currentQ.title}</h3>
               <p className="text-[15px] text-muted mt-2">{currentQ.subtitle}</p>
             </div>
 
@@ -148,7 +151,7 @@ export function DiagnosticWizard() {
               </div>
 
               <div>
-                <h4 className="text-3xl font-black text-ink mb-2">High Repair Feasibility</h4>
+                <h3 className="text-3xl font-black text-ink mb-2">High Repair Feasibility</h3>
                 <p className="text-[15px] text-muted leading-relaxed">
                   Based on your symptoms, your logic board and NAND storage chip are likely intact. The failure is isolated to power/display circuitry.
                 </p>
@@ -175,7 +178,7 @@ export function DiagnosticWizard() {
                     <Wrench className="h-6 w-6" />
                   </div>
                   <div>
-                    <h5 className="text-[16px] font-bold">Book Doorstep Repair</h5>
+                    <h4 className="text-[16px] font-bold">Book Doorstep Repair</h4>
                     <p className="text-[13px] opacity-80 mt-1">Tested Parts & 90-Day Warranty</p>
                   </div>
                 </div>
@@ -188,7 +191,7 @@ export function DiagnosticWizard() {
                     <IndianRupee className="h-6 w-6 text-ink" />
                   </div>
                   <div>
-                    <h5 className="text-[16px] font-bold text-ink">Cash Out As-Is</h5>
+                    <h4 className="text-[16px] font-bold text-ink">Cash Out As-Is</h4>
                     <p className="text-[13px] text-muted mt-1">Ask about pickup availability</p>
                   </div>
                 </div>

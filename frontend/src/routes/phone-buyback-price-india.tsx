@@ -24,12 +24,12 @@ function RedirectComponent() {
   }, [navigate]);
 
   return (
-    <div className="min-h-screen bg-neutral-50 flex items-center justify-center p-6 text-center">
+    <main id="main-content" className="min-h-screen bg-neutral-50 flex items-center justify-center p-6 text-center">
       <SeoJsonLd schema={[]} />
       <div className="animate-pulse">
         <h1 className="text-xl font-bold text-ink mb-2">Redirecting to new Sell Phone page...</h1>
         <p className="text-muted text-sm">Please wait while we take you to the right place.</p>
       </div>
-    </div>
+    </main>
   );
 }

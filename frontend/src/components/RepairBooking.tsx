@@ -221,8 +221,10 @@ export function RepairBooking() {
         <div className="lg:col-span-7 space-y-8">
           <div className="grid grid-cols-2 gap-4">
             <div>
-              <label className="block text-[13px] font-bold text-ink mb-3 uppercase tracking-wider">Brand</label>
+              <label htmlFor="repair-brand-select" className="block text-[13px] font-bold text-ink mb-3 uppercase tracking-wider">Brand</label>
               <select
+                id="repair-brand-select"
+                aria-label="Brand"
                 value={selectedBrand}
                 onChange={(e) => {
                   setSelectedBrand(e.target.value);
@@ -384,11 +386,13 @@ export function RepairBooking() {
 
               <div className="space-y-3 mb-6">
                 <input
+                  id="repair-customer-name"
                   type="text"
                   required
                   value={custName}
                   onChange={(e) => setCustName(e.target.value)}
                   placeholder="Your Full Name"
+                  aria-label="Your Full Name"
                   className="w-full rounded-xl border border-line bg-white px-4 py-4 text-[15px] text-ink outline-none focus-ring min-h-[48px]"
                 />
                 <div className="relative">
@@ -396,12 +400,14 @@ export function RepairBooking() {
                     +91
                   </span>
                   <input
+                    id="repair-customer-phone"
                     type="tel"
                     required
                     maxLength={10}
                     value={custPhone}
                     onChange={(e) => setCustPhone(e.target.value.replace(/\D/g, "").slice(0, 10))}
                     placeholder="Mobile Number"
+                    aria-label="Mobile Number"
                     className="w-full rounded-xl border border-line bg-white pl-16 pr-4 py-4 text-[15px] text-ink tracking-wider outline-none focus-ring min-h-[48px]"
                   />
                 </div>

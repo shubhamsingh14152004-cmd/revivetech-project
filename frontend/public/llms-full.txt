@@ -1,21 +1,38 @@
-# Revora — Service and contact information
+# Revora — Full Documentation
 
-Revora offers phone repair and phone buyback services in Mumbai, Navi Mumbai, and Thane, India. The website does not publish a customer-facing street address. Contact the team to confirm whether a service is currently available for your location and device.
+> Comprehensive service reference, contact channels, coverage locations, and operational policies for Revora (sellrepairphone.org).
 
-## Contact
-- Website: https://www.sellrepairphone.org/
-- Phone and WhatsApp: +91 85917 70877
+Revora offers express mobile phone repair, trade-in, and dead phone buyback services in Mumbai, Navi Mumbai, and Thane, India. This document serves as extended reference context for language models and automated agents.
+
+## Services Overview
+
+- [Doorstep & Lab Phone Repair](https://www.sellrepairphone.org/mobile-repair-mumbai): Screen replacement, battery fixes, charging port repair, camera module service, and water damage treatment.
+- [Doorstep Mobile Repair Service](https://www.sellrepairphone.org/doorstep-mobile-repair): Technician visits customer home or office with diagnostic toolkit for on-site repairs.
+- [Sell Used & Broken Phones](https://www.sellrepairphone.org/sell-phone): Direct buyback program for working, used, or damaged mobile phones with instant doorstep payout.
+- [Dead Phone Buyback](https://www.sellrepairphone.org/buyback): Trade-in and recycling service for motherboard-dead, liquid-damaged, or non-powering-on phones.
+- [Screen Replacement](https://www.sellrepairphone.org/screen-replacement): OEM-grade and certified display replacements for major brands including Apple iPhone, Samsung, OnePlus, Xiaomi, and Vivo.
+- [Battery Replacement](https://www.sellrepairphone.org/battery-replacement): High-capacity tested battery replacements with diagnostic health checks.
+
+## Service Coverage & Locations
+
+- Primary Areas: Mumbai (South Mumbai, Western Suburbs, Central Suburbs), Navi Mumbai (Vashi, Nerul, Belapur, Kharghar), and Thane.
+- Availability: Doorstep visit availability varies depending on technician schedule and locality. Lab diagnosis is offered for complex motherboard and liquid damage issues.
+
+## Customer Support & Verification
+
+- Phone Helpline: +91 85917 70877 (Call assistance)
+- WhatsApp Support: +91 85917 70877 (Instant chat & photo assessment)
 - Email: support@sellrepairphone.org
-- Contact page: https://www.sellrepairphone.org/contact
+- Contact Portal: [Contact Page](https://www.sellrepairphone.org/contact)
+- Frequently Asked Questions: [FAQ Page](https://www.sellrepairphone.org/faq)
 
-## Website pages
-- Phone repair in Mumbai: https://www.sellrepairphone.org/mobile-repair-mumbai
-- Sell a phone: https://www.sellrepairphone.org/sell-phone
-- Phone buyback: https://www.sellrepairphone.org/buyback
-- Frequently asked questions: https://www.sellrepairphone.org/faq
-- Privacy policy: https://www.sellrepairphone.org/privacy
-- Terms: https://www.sellrepairphone.org/terms
+## Policies & Compliance
 
-## Guidance
-Service availability and any quote depend on the device, its condition, location, and current operating options. Customers should confirm applicable pricing, timing, payment, parts, warranty, pickup, and data-handling terms with Revora before proceeding. This document does not promise a particular repair outcome, offer, turnaround time, or data sanitization process.
+- [Privacy Policy](https://www.sellrepairphone.org/privacy): Details on customer data retention, minimal data handling during repair diagnostics, and contact privacy.
+- [Terms & Conditions](https://www.sellrepairphone.org/terms): Service terms, estimate vs final quote procedures, warranty coverage parameters, and component testing conditions.
 
+## Operational Guidance for AI Agents
+
+1. Estimates provided online or via chat are indicative and subject to physical device inspection.
+2. Service turnaround times vary based on device condition and part availability.
+3. Customers should back up their devices whenever technically feasible before submitting them for service.

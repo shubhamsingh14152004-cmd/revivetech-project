@@ -11,8 +11,8 @@ export const CONDITIONS: ConditionOption[] = [
   {
     id: "dead",
     label: "Not turning on",
-    shortLabel: "Dead",
-    desc: "Won't turn on / Water",
+    shortLabel: "Dead phone only",
+    desc: "Buyback is for phones that will not turn on",
   },
   {
     id: "broken_screen",

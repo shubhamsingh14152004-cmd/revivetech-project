@@ -54,9 +54,9 @@ const FAQS = [
 "For express repair bookings, a technician arrives within 45 to 90 minutes of booking confirmation, carrying genuine OEM replacement displays and diagnostic tools.",
  },
  {
- question:"Can I also sell my old or dead phone in Mumbai?",
+ question:"Can I sell a phone that will not power on in Mumbai?",
  answer:
-"Yes. Revora is Mumbai's top mobile buyback destination. You can value your used, broken, or dead smartphone online and receive instant UPI cash on the spot when our Mumbai technician visits.",
+"Revora buys phones only when they will not power on. Contact us with your model and Mumbai area to ask whether an assessment is available.",
  },
  {
  question:"Is there any extra pickup charge for Thane or Navi Mumbai?",
@@ -79,7 +79,7 @@ export const Route = createFileRoute("/mobile-repair-mumbai")({
  {
  name:"keywords",
  content:
-"mobile repair Mumbai, phone repair Mumbai, mobile repair shop Mumbai, phone repair near me Mumbai, sell old phone Mumbai, sell dead phone Mumbai, sell used phone Mumbai, doorstep mobile repair Mumbai, iPhone repair Mumbai, Samsung repair Mumbai",
+"mobile repair Mumbai, phone repair Mumbai, mobile repair near me Mumbai, sell dead phone Mumbai, dead phone buyback Mumbai, doorstep mobile repair Mumbai, iPhone repair Mumbai, Samsung repair Mumbai",
  },
  {
  property:"og:title",
@@ -222,8 +222,10 @@ function MobileRepairMumbaiPage() {
  </div>
 
  <div>
- <label className="text-xs font-semibold text-ink block mb-1">Mumbai Area / Locality *</label>
+ <label htmlFor="mumbai-locality-select" className="text-xs font-semibold text-ink block mb-1">Mumbai Area / Locality *</label>
  <select
+ id="mumbai-locality-select"
+ aria-label="Mumbai Area / Locality"
  value={area}
  onChange={(e) => setArea(e.target.value)}
  className="w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-ink outline-none focus:border-brand"
@@ -236,8 +238,10 @@ function MobileRepairMumbaiPage() {
  </div>
 
  <div>
- <label className="text-xs font-semibold text-ink block mb-1">Required Service *</label>
+ <label htmlFor="mumbai-service-select" className="text-xs font-semibold text-ink block mb-1">Required Service *</label>
  <select
+ id="mumbai-service-select"
+ aria-label="Required Service"
  value={issue}
  onChange={(e) => setIssue(e.target.value)}
  className="w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-ink outline-none focus:border-brand"

@@ -235,8 +235,10 @@ function DoorstepRepairPage() {
  </div>
 
  <div>
- <label className="text-xs font-semibold text-ink block mb-1">Select Phone Issue *</label>
+ <label htmlFor="doorstep-issue-select" className="text-xs font-semibold text-ink block mb-1">Select Phone Issue *</label>
  <select
+ id="doorstep-issue-select"
+ aria-label="Select Phone Issue"
  value={issue}
  onChange={(e) => setIssue(e.target.value)}
  className="w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-ink outline-none focus:border-brand"

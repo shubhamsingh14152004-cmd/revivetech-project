@@ -40,7 +40,7 @@ export function FaqSection() {
     <div className="relative rounded-[32px] bg-white p-6 md:p-10 overflow-hidden border border-line shadow-sm">
       <div className="relative z-10 flex flex-col md:flex-row md:items-start justify-between gap-6 border-b border-line pb-8">
         <div className="flex-1">
-          <h3 className="text-2xl md:text-3xl font-bold text-ink">Frequently asked questions</h3>
+          <h2 className="text-2xl md:text-3xl font-bold text-ink">Frequently asked questions</h2>
           <p className="text-[16px] text-muted mt-2 max-w-xl leading-relaxed">
             Answers about phone assessments, repairs, data preparation, and service areas.
           </p>

@@ -1,17 +1,23 @@
 # Revora
 
-Revora provides phone repair and phone buyback services in Mumbai, Navi Mumbai, and Thane, India.
+> Express doorstep and lab mobile phone repair, trade-in, and dead phone buyback services in Mumbai, Navi Mumbai, and Thane, India.
 
-- Website: https://www.sellrepairphone.org/
-- Phone and WhatsApp: +91 85917 70877
-- Email: support@sellrepairphone.org
-- Contact: https://www.sellrepairphone.org/contact
+Revora provides phone repair and phone buyback services across the Mumbai Metropolitan Region. Service availability, device assessments, pricing, repair times, and terms depend on the device model, condition, and location.
 
-## Services
+## Core Services
 
-- Phone repair: https://www.sellrepairphone.org/mobile-repair-mumbai
-- Sell or trade in a phone: https://www.sellrepairphone.org/sell-phone
-- Phone buyback: https://www.sellrepairphone.org/buyback
-- Frequently asked questions: https://www.sellrepairphone.org/faq
+- [Doorstep & Lab Phone Repair](https://www.sellrepairphone.org/mobile-repair-mumbai): Screen replacement, battery fixes, water damage repair, and hardware diagnostics in Mumbai, Thane, and Navi Mumbai.
+- [Sell Used & Broken Phones](https://www.sellrepairphone.org/sell-phone): Instant evaluation and cash pickup for working, cracked, or second-hand smartphones.
+- [Dead Phone Buyback](https://www.sellrepairphone.org/buyback): Trade in dead, motherboard-damaged, or non-functioning devices for cash value.
+- [Doorstep Repair Services](https://www.sellrepairphone.org/doorstep-mobile-repair): Convenient on-site mobile repair technicians visiting your home or office.
 
-Service availability, assessment, pricing, repair times, and terms depend on the device and location. Contact Revora to confirm current options. Do not assume an estimate is a final offer.
+## Support & Information
+
+- [Frequently Asked Questions](https://www.sellrepairphone.org/faq): Common inquiries regarding repair warranties, pricing estimates, doorstep safety, and data handling.
+- [Contact Revora](https://www.sellrepairphone.org/contact): Contact details including phone helpline (+91 85917 70877), WhatsApp chat, and direct email support.
+- [Privacy Policy](https://www.sellrepairphone.org/privacy): Information on how customer contact and device information is collected, processed, and safeguarded.
+- [Terms of Service](https://www.sellrepairphone.org/terms): Detailed service terms, warranty eligibility, assessment conditions, and disclaimer guidelines.
+
+## Optional
+
+- [Full Service Documentation](https://www.sellrepairphone.org/llms-full.txt): Extended documentation and detailed operational context for AI agents.

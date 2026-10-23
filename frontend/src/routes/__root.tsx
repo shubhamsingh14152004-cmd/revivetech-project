@@ -132,6 +132,12 @@ function RootShell({ children }: { children: ReactNode }) {
         <HeadContent />
       </head>
       <body>
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[99999] focus:rounded-md focus:bg-brand focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white focus:shadow-md"
+        >
+          Skip to main content
+        </a>
         {children}
         <Scripts />
       </body>
@@ -150,16 +156,24 @@ function ClientOnlyToaster() {
 
 function RouteProgressBar() {
   const router = useRouter();
-  const isLoading = router.state.status === 'pending';
-  
+  const isLoading = router.state.status === "pending";
+
   return (
-    <div 
+    <div
+      aria-hidden="true"
       style={{
-        position: 'fixed', top: 0, left: 0, height: '2px', backgroundColor: '#007F5F', zIndex: 10000,
-        transition: 'width 200ms ease-out, opacity 200ms ease-out',
-        width: isLoading ? '60%' : '100%',
+        position: "fixed",
+        top: 0,
+        left: 0,
+        height: "2px",
+        width: "100%",
+        backgroundColor: "#007F5F",
+        zIndex: 10000,
+        transformOrigin: "left",
+        transform: isLoading ? "scaleX(0.6)" : "scaleX(1)",
         opacity: isLoading ? 1 : 0,
-        pointerEvents: 'none'
+        transition: "transform 200ms ease-out, opacity 200ms ease-out",
+        pointerEvents: "none",
       }}
     />
   );

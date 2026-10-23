@@ -55,7 +55,7 @@ export const Route = createFileRoute("/")({
       {
         name: "keywords",
         content:
-          "Revora, sell old smartphone, sell used phone, phone repair Mumbai, doorstep mobile repair, sell dead phone, sell broken phone, purana mobile becho",
+          "Revora, phone repair Mumbai, doorstep mobile repair, sell dead phone Mumbai, dead phone buyback",
       },
       {
         property: "og:title",
@@ -81,13 +81,21 @@ export const Route = createFileRoute("/")({
       },
       { name: "twitter:image", content: "https://www.sellrepairphone.org/images/revora-logo-horizontal.png" },
     ],
-    links: [{ rel: "canonical", href: "https://www.sellrepairphone.org/" }],
+    links: [
+      { rel: "canonical", href: "https://www.sellrepairphone.org/" },
+      { rel: "preload", as: "image", href: heroPhone, fetchPriority: "high" },
+    ],
   }),
  component: Index,
 });
 
 function Index() {
  const [activeTab, setActiveTab] = useState<"sell" |"repair" |"triage">("sell");
+ const [isVideoMounted, setIsVideoMounted] = useState(false);
+
+ React.useEffect(() => {
+   setIsVideoMounted(true);
+ }, []);
 
  // Custom Quote Form state
  const [quoteName, setQuoteName] = useState("");
@@ -194,6 +202,7 @@ function Index() {
  <SeoJsonLd schema={[localBusinessSchema, websiteSchema]} />
  <SiteHeader onOpenRepairModal={openRepairPopup} />
 
+ <main id="main-content">
  {/* Hero Section */}
  <section className="mx-auto max-w-7xl px-4 sm:px-6 pt-8 pb-10 md:pt-14 md:pb-16 overflow-hidden">
  <div className="grid items-center gap-8 lg:gap-12 lg:grid-cols-12">
@@ -219,7 +228,7 @@ function Index() {
  className="inline-flex items-center justify-center gap-2 rounded-full bg-brand hover:bg-brand-ink px-6 py-3.5 text-sm font-bold text-white shadow-md transition cursor-pointer text-center"
  >
  <IndianRupee className="h-4 w-4 text-white" />
- <span>Sell Phone (WhatsApp Quote)</span>
+ <span>Sell Dead Phone (WhatsApp Quote)</span>
  </a>
  <button
  type="button"
@@ -256,7 +265,7 @@ function Index() {
 
  {/* Service area and contact details */}
  <div className="mt-8 border-t border-line pt-5 w-full text-sm text-muted">
- <p className="font-semibold text-ink">Phone repair and buyback in {siteConfig.serviceAreas.join(", ")}</p>
+ <p className="font-semibold text-ink">Phone repair and dead-phone buyback in {siteConfig.serviceAreas.join(", ")}</p>
  <p className="mt-1">Contact us to confirm current service availability for your area.</p>
  </div>
  </div>
@@ -266,6 +275,7 @@ function Index() {
  <div className="relative rounded-3xl bg-white p-2.5 sm:p-3 border border-line shadow-lg overflow-hidden">
  <div className="relative w-full overflow-hidden rounded-2xl border border-line bg-brand-ink/5">
  <div className="relative w-full overflow-hidden rounded-2xl aspect-[4/3] sm:aspect-square lg:aspect-[4/3]">
+ {isVideoMounted ? (
  <video
  src="/videos/revora-animation.mp4"
  poster={heroPhone}
@@ -273,13 +283,24 @@ function Index() {
  muted
  loop
  playsInline
- preload="metadata"
+ preload="none"
  aria-label="Animation showing the phone repair process"
  tabIndex={-1}
  className="w-full h-full object-cover scale-[1.09] -translate-x-[2%] -translate-y-[2%] rounded-2xl block mx-auto"
  >
  Your browser does not support the video tag.
  </video>
+ ) : (
+ <img
+ src={heroPhone}
+ alt="Revora phone repair process animation poster"
+ width={623}
+ height={779}
+ fetchPriority="high"
+ decoding="async"
+ className="w-full h-full object-cover scale-[1.09] -translate-x-[2%] -translate-y-[2%] rounded-2xl block mx-auto"
+ />
+ )}
  </div>
   <Link
     to="/doorstep-phone-service-video"
@@ -357,9 +378,9 @@ function Index() {
  Availability varies
  </span>
  </div>
- <h3 className="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight">
+ <h2 className="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight">
  Ask about repair options for your phone
- </h3>
+ </h2>
  <p className="text-sm text-brand-ink leading-relaxed">
  Share your model, symptoms, and location. We can discuss assessment, current availability, pricing, and any applicable terms before you decide.
  </p>
@@ -383,9 +404,9 @@ function Index() {
  <PhoneCall className="h-3.5 w-3.5 text-brand" />
  Contact Revora
  </div>
- <h2 className="text-3xl font-bold tracking-tight md:text-4xl text-ink">
+ <h3 className="text-3xl font-bold tracking-tight md:text-4xl text-ink">
  Request a Custom Priority Tech Quote
- </h2>
+ </h3>
  <p className="mt-2 text-sm text-muted">
  Have a rare phone, bulk dead devices from your business, or a
  complex logic board fault? Message our master lab techs.
@@ -397,6 +418,7 @@ function Index() {
  href="tel:8591770877"
  className="inline-flex items-center gap-1.5 rounded-xl bg-background hover:bg-line border border-line px-3.5 py-1.5 text-xs font-bold text-ink transition hover:text-brand"
  title="Call 8591770877"
+ aria-label="Call 8591770877"
  >
  <PhoneCall className="h-3.5 w-3.5 text-brand" />
  <span>Call 8591770877</span>
@@ -405,54 +427,63 @@ function Index() {
  href={waHref("GENERAL")}
  target="_blank"
  rel="noopener noreferrer"
- className="inline-flex items-center gap-1.5 rounded-xl bg-brand-tint hover:bg-[#cbf0df] border border-brand/30 px-3.5 py-1.5 text-xs font-bold text-brand-ink transition"
+ className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 px-3.5 py-1.5 text-xs font-bold text-emerald-900 transition"
  title="WhatsApp 8591770877"
+ aria-label="WhatsApp 8591770877"
  >
- <WhatsAppIcon className="h-3.5 w-3.5 fill-brand-ink" />
+ <WhatsAppIcon className="h-3.5 w-3.5 fill-emerald-800" />
  <span>WhatsApp 8591770877</span>
  </a>
  </div>
  </div>
 
  <form onSubmit={handleCustomQuoteSubmit} className="grid gap-4 md:grid-cols-2 relative z-10">
- <label className="text-xs text-ink">
+ <label htmlFor="quote-name" className="text-xs text-ink">
  <span className="font-semibold">Full Name *</span>
  <input
+ id="quote-name"
  type="text"
  required
  value={quoteName}
  onChange={(e) => setQuoteName(e.target.value)}
  placeholder="Alex Taylor"
+ aria-label="Full Name"
  className="mt-1.5 w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-ink placeholder:text-slate-400 outline-none transition focus:border-brand focus:ring-1 focus:ring-brand/30"
  />
  </label>
 
- <label className="text-xs text-ink">
+ <label htmlFor="quote-phone" className="text-xs text-ink">
  <span className="font-semibold">Phone Number (For Fast SMS Quote) *</span>
  <input
+ id="quote-phone"
  type="tel"
  required
  value={quotePhone}
  onChange={(e) => setQuotePhone(e.target.value)}
  placeholder="+91 98765 43210"
+ aria-label="Phone Number"
  className="mt-1.5 w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-ink placeholder:text-slate-400 outline-none transition focus:border-brand focus:ring-1 focus:ring-brand/30"
  />
  </label>
 
- <label className="text-xs text-ink">
+ <label htmlFor="quote-model" className="text-xs text-ink">
  <span className="font-semibold">Phone Model & Storage</span>
  <input
+ id="quote-model"
  type="text"
  value={quoteModel}
  onChange={(e) => setQuoteModel(e.target.value)}
  placeholder="e.g. iPhone 15 Pro Max 512GB, Galaxy S24 Ultra…"
+ aria-label="Phone Model & Storage"
  className="mt-1.5 w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-ink placeholder:text-slate-400 outline-none transition focus:border-brand focus:ring-1 focus:ring-brand/30"
  />
  </label>
 
- <label className="text-xs text-ink">
+ <label htmlFor="quote-service" className="text-xs text-ink">
  <span className="font-semibold">Service Needed</span>
  <select
+ id="quote-service"
+ aria-label="Service Needed"
  value={quoteService}
  onChange={(e) => setQuoteService(e.target.value)}
  className="mt-1.5 w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-ink outline-none transition focus:border-brand focus:ring-1 focus:ring-brand/30 cursor-pointer"
@@ -466,9 +497,11 @@ function Index() {
  </select>
  </label>
 
- <label className="md:col-span-2 text-xs text-ink">
+ <label htmlFor="quote-details" className="md:col-span-2 text-xs text-ink">
  <span className="font-semibold">Device Condition & Symptoms</span>
  <textarea
+ id="quote-details"
+ aria-label="Device Condition & Symptoms"
  rows={3}
  value={quoteDetails}
  onChange={(e) => setQuoteDetails(e.target.value)}
@@ -575,6 +608,7 @@ function Index() {
  </div>
  </div>
  </section>
+ </main>
 
  {/* Site Comprehensive SEO Footer */}
  <SiteFooter />
