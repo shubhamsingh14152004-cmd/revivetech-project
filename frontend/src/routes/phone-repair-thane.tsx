@@ -62,10 +62,6 @@ export const Route = createFileRoute("/phone-repair-thane")({
         content: "Doorstep phone repair in Thane West, Ghodbunder & Majiwada. Phone buyback is only for devices that will not power on; contact Revora to confirm current assessment availability.",
       },
       {
-        name: "keywords",
-        content: "phone repair Thane, mobile repair Thane West, sell dead phone Thane, doorstep phone repair Ghodbunder, iPhone repair Thane, purana phone becho Thane",
-      },
-      {
         property: "og:title",
         content: "Phone Repair & Dead Phone Buyback in Thane | Revora",
       },
@@ -192,7 +188,7 @@ function LocalityPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Truck className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation is 100% free with zero hidden charges.</span>
+                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation has zero hidden charges.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-brand shrink-0 mt-0.5" />

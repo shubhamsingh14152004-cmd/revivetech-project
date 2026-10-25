@@ -67,8 +67,12 @@ for (const file of files) {
     // Check banned phrases
     for (const phrase of bannedPhrases) {
       if (phrase.includes("guarantee") && file.includes("terms.tsx")) continue;
-      
-      const regex = new RegExp(`\\b${phrase.replace(/[-[\]{}()*+?.,\\^$|#\s]/g, '\\$&')}\\b`, 'i');
+      if (phrase === "100%" && (line.includes("width:") || line.includes("calc(") || line.includes("100%;"))) continue;
+
+      const escaped = phrase.replace(/[-[\]{}()*+?.,\\^$|#\s]/g, '\\$&');
+      const startBoundary = /^\w/.test(phrase) ? '\\b' : '(?:^|\\W)';
+      const endBoundary = /\w$/.test(phrase) ? '\\b' : '(?=[^\\w]|$)';
+      const regex = new RegExp(`${startBoundary}${escaped}${endBoundary}`, 'i');
       if (regex.test(line)) {
         console.error(`[BANNED PHRASE] ${file}:${i + 1}: Found "${phrase}"`);
         errors++;

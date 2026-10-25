@@ -62,10 +62,6 @@ export const Route = createFileRoute("/doorstep-mobile-repair-andheri")({
         content: "Fast doorstep mobile phone repair & dead phone buyback in Andheri East & West, Lokhandwala & MIDC. 90-day warranty, tested parts, and instant UPI payment.",
       },
       {
-        name: "keywords",
-        content: "doorstep mobile repair Andheri, phone repair Andheri East, mobile repair Lokhandwala, sell dead phone Andheri, iPhone repair Andheri West, mobile screen repair MIDC",
-      },
-      {
         property: "og:title",
         content: "Doorstep Mobile Repair & Buyback in Andheri | Revora",
       },
@@ -192,7 +188,7 @@ function LocalityPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Truck className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation is 100% free with zero hidden charges.</span>
+                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation has zero hidden charges.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-brand shrink-0 mt-0.5" />

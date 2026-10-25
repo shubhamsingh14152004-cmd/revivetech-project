@@ -95,7 +95,7 @@ function IphoneRepairPage() {
                 <tr className="border-b border-line"><th className="bg-background py-4 px-6 font-bold text-ink">Warranty</th><td className="py-4 px-6 text-muted">{claim("repair_warranty_90") || "90-Day Warranty"}</td></tr>
                 <tr className="border-b border-line"><th className="bg-background py-4 px-6 font-bold text-ink">Service Area</th><td className="py-4 px-6 text-muted">Mumbai, Navi Mumbai, Thane {claim("free_pickup") ? `(${claim("free_pickup")})` : ""}</td></tr>
                 <tr className="border-b border-line"><th className="bg-background py-4 px-6 font-bold text-ink">Payment Accepted</th><td className="py-4 px-6 text-muted">{claim("upi_payout") || "UPI, Bank Transfer"}</td></tr>
-                <tr><th className="bg-background py-4 px-6 font-bold text-ink">Data Handling</th><td className="py-4 px-6 text-muted">100% Data Integrity preserved during hardware swaps</td></tr>
+                <tr><th className="bg-background py-4 px-6 font-bold text-ink">Data Handling</th><td className="py-4 px-6 text-muted">Data integrity prioritized during hardware swaps</td></tr>
               </tbody>
             </table>
           </div>

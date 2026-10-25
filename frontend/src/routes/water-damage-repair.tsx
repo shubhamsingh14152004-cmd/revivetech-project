@@ -78,11 +78,6 @@ export const Route = createFileRoute("/water-damage-repair")({
 "Phone pani me gir gaya? Emergency phone water damage repair. Ultrasonic circuit cleaning, motherboard micro-soldering & data recovery. 90-day warranty & free doorstep pickup.",
  },
  {
- name:"keywords",
- content:
-"phone pani me gir gaya repair, mobile pani me gir gaya repair, phone water damage repair, dropped phone in water fix, liquid damage phone repair, wet phone repair, water damage repair near me",
- },
- {
  property:"og:title",
  content:"Phone Water Damage Repair Near Me — Phone Pani Me Gir Gaya | Revora",
  },
@@ -186,7 +181,7 @@ function WaterDamageRepairPage() {
  <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm text-slate-600">
  <div className="flex items-center gap-2">
  <Clock className="w-4 h-4 text-brand" />
- <span>Same-Day Chemical Bath</span>
+ <span>Ultrasonic Chemical Bath</span>
  </div>
  <div className="flex items-center gap-2">
  <ShieldCheck className="w-4 h-4 text-brand" />

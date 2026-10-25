@@ -10,13 +10,16 @@ User-agent: GPTBot
 User-agent: PerplexityBot
 User-agent: ClaudeBot
 Allow: /
+Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
 
 User-agent: *
 Allow: /
+Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
 
 Sitemap: https://www.sellrepairphone.org/sitemap.xml
 Sitemap: https://www.sellrepairphone.org/video-sitemap.xml
+

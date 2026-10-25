@@ -77,11 +77,6 @@ export const Route = createFileRoute("/mobile-repair-mumbai")({
 "Fast mobile phone repair in Mumbai. Fast screen replacement, battery repair & dead phone fix at your home or office. Free doorstep visit in Andheri, Bandra, Borivali, Thane & Navi Mumbai.",
  },
  {
- name:"keywords",
- content:
-"mobile repair Mumbai, phone repair Mumbai, mobile repair near me Mumbai, sell dead phone Mumbai, dead phone buyback Mumbai, doorstep mobile repair Mumbai, iPhone repair Mumbai, Samsung repair Mumbai",
- },
- {
  property:"og:title",
  content:"Mobile Phone Repair in Mumbai — Professional Doorstep Service | Revora",
  },
@@ -246,11 +241,11 @@ function MobileRepairMumbaiPage() {
  onChange={(e) => setIssue(e.target.value)}
  className="w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-ink outline-none focus:border-brand"
  >
- <option value="Screen Replacement">Mobile Screen Replacement (Free Tempered Glass)</option>
- <option value="Battery Replacement">Battery Replacement (100% Health)</option>
+ <option value="Screen Replacement">Mobile Screen Replacement (Grade-A Display)</option>
+ <option value="Battery Replacement">Battery Replacement (Full Health)</option>
  <option value="Charging Port Repair">Charging Port Repair / Loose Pin</option>
  <option value="Dead Phone Repair">Dead Phone Repair (Won't Power On)</option>
- <option value="Sell Old Phone">Sell Old / Used Phone for Cash</option>
+ <option value="Sell Old Phone">Sell Dead Phone for Cash</option>
  </select>
  </div>
 

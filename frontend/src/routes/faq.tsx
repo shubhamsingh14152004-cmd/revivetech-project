@@ -84,7 +84,7 @@ const ALL_FAQS = [
     category: "Phone Repairs",
     question: "Will my phone data be erased during a repair?",
     answer:
-      "No! Standard hardware replacements such as screens, batteries, cameras, and charging ports do not alter flash memory storage. Your photos, contacts, WhatsApp chats, and apps remain 100% intact.",
+      "No! Standard hardware replacements such as screens, batteries, cameras, and charging ports do not alter flash memory storage. Your photos, contacts, WhatsApp chats, and apps remain intact.",
   },
   {
     category: "Phone Repairs",
@@ -110,11 +110,6 @@ export const Route = createFileRoute("/faq")({
  name:"description",
  content:
 "Got questions about phone repairs, selling dead phones, doorstep pickups, data wiping, or warranties? Find answers to all Revora frequently asked questions.",
- },
- {
- name:"keywords",
- content:
-"Revora FAQ, phone repair questions, sell dead phone questions, doorstep phone repair, mobile repair warranty, screen replacement time",
  },
  {
  property:"og:title",

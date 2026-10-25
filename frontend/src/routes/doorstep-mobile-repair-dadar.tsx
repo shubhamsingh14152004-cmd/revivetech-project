@@ -62,10 +62,6 @@ export const Route = createFileRoute("/doorstep-mobile-repair-dadar")({
         content: "Doorstep mobile phone repair & dead phone buyback in Dadar, Shivaji Park & Lower Parel. Free doorstep service, 90-day warranty, and instant payment via UPI.",
       },
       {
-        name: "keywords",
-        content: "doorstep mobile repair Dadar, phone repair Shivaji Park, mobile repair Lower Parel, sell dead phone Dadar, iPhone repair Prabhadevi, phone buyback Dadar West",
-      },
-      {
         property: "og:title",
         content: "Doorstep Mobile Repair & Buyback in Dadar | Revora",
       },
@@ -192,7 +188,7 @@ function LocalityPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Truck className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation is 100% free with zero hidden charges.</span>
+                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation has zero hidden charges.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-brand shrink-0 mt-0.5" />

@@ -25,14 +25,14 @@ import heroPhone from"../assets/hero-phone.jpg";
 const MOTOROLA_SERVICES = [
  {
  title:"pOLED Curved & Flat Screen Replacement",
- desc:"Original 144Hz pOLED displays for Motorola Edge and Moto G series with 100% responsive touch and in-display fingerprint calibration.",
+ desc:"Quality 144Hz pOLED displays for Motorola Edge and Moto G series with responsive touch and in-display fingerprint calibration.",
  time:"35 - 50 Mins",
  warranty:"90-Day Priority Warranty",
  },
  {
  title:"Motorola Razr Foldable Display & Hinge Repair",
  desc:"Specialized Ultra Thin Glass (UTG) replacement, zero-gap teardrop hinge alignment, and crease recalibration.",
- time:"Same-Day / 24h",
+ time:"Prompt Service / 24h",
  warranty:"90-Day Priority Warranty",
  },
  {
@@ -77,11 +77,6 @@ export const Route = createFileRoute("/motorola-repair")({
  name:"description",
  content:
 "Expert Motorola phone repair. pOLED screen replacement, Razr folding hinge fix, TurboPower port & battery swap. 90-day warranty & free doorstep pickup.",
- },
- {
- name:"keywords",
- content:
-"Motorola repair, Moto repair near me, Motorola service center, Moto G screen replacement, Motorola Razr repair, Motorola battery replacement, Motorola Edge repair",
  },
  {
  property:"og:title",

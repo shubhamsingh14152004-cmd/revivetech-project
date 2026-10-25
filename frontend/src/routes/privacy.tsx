@@ -22,11 +22,6 @@ export const Route = createFileRoute("/privacy")({
 "Revora Privacy Policy: Learn how we protect customer data, perform NIST 800-88 cryptographic wiping on trade-in smartphones, and handle personal information.",
  },
  {
- name:"keywords",
- content:
-"Revora privacy policy, phone data security, NIST 800-88 wiping, smartphone repair data protection, sell phone data privacy",
- },
- {
  property:"og:title",
  content:"Privacy Policy & Data Security — Revora",
  },

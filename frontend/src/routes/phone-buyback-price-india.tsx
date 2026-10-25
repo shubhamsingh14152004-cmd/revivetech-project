@@ -1,9 +1,12 @@
 import React, { useEffect } from "react";
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, useNavigate, redirect } from "@tanstack/react-router";
 import { SeoJsonLd } from "../components/SeoJsonLd";
 
 // This file exists to manage the visibility and SEO of the legacy /phone-buyback-price-india URL.
 export const Route = createFileRoute("/phone-buyback-price-india")({
+  beforeLoad: () => {
+    throw redirect({ to: "/sell-phone" });
+  },
   head: () => ({
     meta: [
       { name: "robots", content: "noindex, follow" },

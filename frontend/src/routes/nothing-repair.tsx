@@ -64,7 +64,7 @@ const NOTHING_SERVICES = [
   {
     title: "Nothing OS Bootloop & Motherboard Micro-Soldering",
     desc: "Component-level motherboard repair, power IC replacement, and software flash recovery for devices stuck on the Nothing boot screen.",
-    time: "Same-Day / 24h",
+    time: "Prompt Service / 24h",
     warranty: "90-Day Priority Warranty",
   },
 ];
@@ -72,7 +72,7 @@ const NOTHING_SERVICES = [
 const FAQS = [
   {
     question: "Will the Glyph Interface lights work properly after screen or back glass replacement?",
-    answer: "Yes! Our technicians carefully isolate and re-align each Glyph LED strip, optical diffuser, and ambient sensor. We run automated diagnostic light checks to ensure 100% illumination synchronization with Nothing OS ringtones and timers.",
+    answer: "Yes! Our technicians carefully isolate and re-align each Glyph LED strip, optical diffuser, and ambient sensor. We run diagnostic light checks to ensure illumination synchronization with Nothing OS ringtones and timers.",
   },
   {
     question: "Do you use original transparent back glass for Nothing Phone (1) and Phone (2)?",
@@ -97,10 +97,6 @@ export const Route = createFileRoute("/nothing-repair")({
       {
         name: "description",
         content: "Expert Nothing Phone (1), Phone (2), and Phone (2a) repair in Mumbai. OLED display replacement, Glyph LED fix, transparent back glass, 90-day warranty.",
-      },
-      {
-        name: "keywords",
-        content: "nothing phone repair, nothing phone 1 screen replacement, nothing phone 2 display repair, nothing glyph interface fix, nothing phone service center mumbai, nothing phone back glass replacement",
       },
       {
         property: "og:title",
@@ -217,7 +213,7 @@ function NothingRepairPage() {
                 </tr>
                 <tr className="border-b border-line">
                   <th className="bg-background py-3.5 px-5 font-bold text-ink">Glyph LED Calibration</th>
-                  <td className="py-3.5 px-5 text-muted">100% Diagnostic Pattern & Brightness Synchronized</td>
+                  <td className="py-3.5 px-5 text-muted">Diagnostic Pattern & Brightness Synchronized</td>
                 </tr>
                 <tr className="border-b border-line">
                   <th className="bg-background py-3.5 px-5 font-bold text-ink">Service Coverage</th>

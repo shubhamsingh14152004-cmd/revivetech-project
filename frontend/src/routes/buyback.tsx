@@ -61,11 +61,6 @@ export const Route = createFileRoute("/buyback")({
 "Ask Revora about selling or trading in a phone. Share the model and condition to confirm whether an assessment is available in your area.",
  },
  {
- name:"keywords",
- content:
-"phone buyback, mobile phone trade in, corporate phone buyback, smartphone trade in program, itad phone recycling, device buyback, sell old phone fleet",
- },
- {
  property:"og:title",
  content:"Mobile Phone Buyback & Trade-In Program | Revora",
  },

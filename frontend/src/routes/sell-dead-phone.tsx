@@ -44,7 +44,7 @@ const DEAD_PHONE_FAQS = [
  {
  question:"What happens to my private data if I cannot turn on the phone to format it?",
  answer:
-"Data security is our #1 priority. If a device cannot boot into recovery mode, our lab technicians either desolder and electrically wipe the NAND flash chip under NIST 800-88 guidelines or physically shred the storage chip upon request.",
+"Data security is our highest priority. If a device cannot boot into recovery mode, our lab technicians either desolder and electrically wipe the NAND flash chip under NIST 800-88 guidelines or physically shred the storage chip upon request.",
  },
  {
  question:"Should I repair my dead phone or sell it directly?",
@@ -63,11 +63,6 @@ export const Route = createFileRoute("/sell-dead-phone")({
  name:"description",
  content:
 "Sell your dead mobile phone that won't turn on for fair value. Fair salvage price for non-working, short-circuited, or motherboard-damaged smartphones with free doorstep pickup in Mumbai & India.",
- },
- {
- name:"keywords",
- content:
-"sell dead phone, sell dead mobile, sell dead phone near me, sell phone that won't turn on, sell phone that does not turn on, band phone becho, dead phone price, dead mobile buyer, dead phone cash price, sell non working phone, dead phone scrap value, sell motherboard damaged phone",
  },
  {
  property:"og:title",
@@ -184,7 +179,7 @@ function SellDeadPhonePage() {
  Why Does a Dead Phone Still Have Cash Value?
  </h2>
  <p className="text-slate-600 text-base leading-relaxed">
- When a smartphone's motherboard or power IC fails, 80% of its physical sub-assemblies usually remain in mint condition. Rather than polluting landfills, these high-grade parts are harvested for micro-soldering repairs and circular electronics recycling.
+ When a smartphone's motherboard or power IC fails, many of its physical sub-assemblies usually remain in functional condition. Rather than polluting landfills, these parts are reclaimed for micro-soldering repairs and circular electronics recycling.
  </p>
  </div>
 
@@ -215,7 +210,7 @@ function SellDeadPhonePage() {
  </div>
  <h3 className="text-lg font-bold text-ink mb-2">Internal Sub-Flex Boards & Motors</h3>
  <p className="text-xs text-slate-600 leading-relaxed">
- Taptic engines, charging flex ribbons, ear-speakers, and antenna bands are safely harvested to bring other broken phones back to life.
+ Taptic engines, charging flex ribbons, ear-speakers, and antenna bands are safely reclaimed to repair other broken devices.
  </p>
  </div>
  </div>

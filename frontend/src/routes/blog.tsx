@@ -22,7 +22,7 @@ const ARTICLES = [
     category: "Sell & Buyback Guide",
     readTime: "5 min read",
     date: "October 2026",
-    summary: "Why non-working, short-circuited, and liquid-damaged smartphones still hold real cash value for hardware recycling and OEM parts harvesting.",
+    summary: "Why non-working, short-circuited, and liquid-damaged smartphones still hold real cash value for circular electronics recycling and spare parts reclamation.",
     ctaLink: "/phone-not-turning-on",
     ctaText: "Read the Dead Phone Guide",
   },

@@ -79,11 +79,6 @@ export const Route = createFileRoute("/vivo-repair")({
 "Expert Vivo & iQOO phone repair. Curved AMOLED screen replacement, FlashCharge port, Zeiss camera repair & battery swap. 90-day warranty & free doorstep pickup.",
  },
  {
- name:"keywords",
- content:
-"Vivo repair, iQOO repair, Vivo repair near me, Vivo screen replacement, Vivo service center, Vivo FlashCharge repair, Vivo battery replacement, Vivo X100 repair, Vivo V30 repair",
- },
- {
  property:"og:title",
  content:"Vivo & iQOO Repair Near Me — Curved Screen, Camera & Battery Fix | Revora",
  },

@@ -28,13 +28,13 @@ const SCREEN_TYPES = [
  {
  type:"Glass-Only OCA Refurbishing",
  suitableFor:"Glass is shattered, but display colors and touch work perfectly.",
- benefit:"Retain your 100% original OEM OLED panel and save up to 40% cost.",
+ benefit:"Retain your original display panel and save up to 40% cost.",
  time:"45 - 60 Mins",
  },
  {
  type:"Full OLED / Dynamic AMOLED Assembly",
  suitableFor:"Display has black bleeding spots, colored lines, or touch has dead zones.",
- benefit:"Brand new OEM-grade 120Hz display with full TrueTone & fingerprint compatibility.",
+ benefit:"High-grade replacement display with full touch and fingerprint compatibility.",
  time:"30 - 45 Mins",
  },
  {
@@ -54,7 +54,7 @@ const FAQS = [
  {
  question:"Will I lose my phone data during a screen replacement?",
  answer:
-"No! Screen replacements do not touch your motherboard, flash storage, or software. Your photos, contacts, WhatsApp messages, and apps remain 100% untouched.",
+"No! Screen replacements do not touch your motherboard, flash storage, or software. Your photos, contacts, WhatsApp messages, and apps remain unaffected.",
  },
  {
  question:"Do replacement screens come with a warranty?",
@@ -78,11 +78,6 @@ export const Route = createFileRoute("/screen-repair")({
  name:"description",
  content:
 "Phone ki screen toot gayi? Fast mobile phone screen replacement. OEM OLED & glass repair for iPhone, Samsung, OnePlus & Xiaomi with tested parts. 90-day warranty & free doorstep pickup.",
- },
- {
- name:"keywords",
- content:
-"phone ki screen toot gayi, mobile screen repair, screen replacement, mobile display repair, cracked screen repair, broken phone screen repair, phone display replacement, phone glass replacement, iPhone screen replacement, Samsung screen repair, screen repair near me",
  },
  {
  property:"og:title",
@@ -154,18 +149,18 @@ function ScreenRepairPage() {
  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-tint border border-brand/30 text-brand-ink text-xs font-semibold mb-6">
  <Eye className="w-3.5 h-3.5 text-brand" />
- OEM-Grade Calibration • Zero Data Loss assured
+ Quality Display Calibration • Data Integrity Prioritized
  </div>
 
  <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-ink tracking-tight leading-tight">
- Same-Day Mobile{""}
+ Reliable Mobile{""}
  <span className="text-brand">
  Screen Replacement
  </span>
  </h1>
 
  <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed">
- Don't let a shattered glass or unresponsive touch slow you down. Revora replaces cracked smartphone screens with certified OEM-grade displays in just 30 to 45 minutes, backed by our comprehensive 90-Day Priority Warranty.
+ Don't let a shattered glass or unresponsive touch slow you down. Revora replaces cracked smartphone screens with tested quality displays, backed by our 90-Day Priority Warranty.
  </p>
 
  <div className="mt-8 flex flex-wrap items-center justify-center gap-4">

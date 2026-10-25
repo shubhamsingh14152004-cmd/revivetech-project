@@ -62,10 +62,6 @@ export const Route = createFileRoute("/phone-repair-navi-mumbai")({
         content: "Doorstep mobile repair and dead phone buyback in Navi Mumbai: Vashi, Nerul, Belapur & Seawoods. Free doorstep pickup, 90-day warranty, and instant UPI payment.",
       },
       {
-        name: "keywords",
-        content: "phone repair Navi Mumbai, mobile repair Vashi, sell dead phone Navi Mumbai, doorstep mobile repair Nerul, iPhone repair Belapur, band phone becho Vashi",
-      },
-      {
         property: "og:title",
         content: "Phone Repair & Dead Phone Buyback Navi Mumbai | Revora",
       },
@@ -192,7 +188,7 @@ function LocalityPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Truck className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation is 100% free with zero hidden charges.</span>
+                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation has zero hidden charges.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-brand shrink-0 mt-0.5" />

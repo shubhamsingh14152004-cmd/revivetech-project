@@ -66,11 +66,6 @@ export const Route = createFileRoute("/repair")({
 "Ask Revora about mobile phone repair in Mumbai, Navi Mumbai and Thane. Share your phone model and symptoms to discuss assessment, service options and availability.",
  },
  {
- name:"keywords",
- content:
-"phone repair near me, mobile repair near me, phone repair karwana hai, mobile repair karwana hai, phone thik karwana hai, band phone repair, phone chalu nahi ho raha repair, mobile screen replacement, phone battery replacement, doorstep phone repair",
- },
- {
  property:"og:title",
  content:"Mobile Phone Repair in Mumbai | Revora",
  },

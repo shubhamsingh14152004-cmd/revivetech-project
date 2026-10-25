@@ -50,7 +50,7 @@ const FAQS = [
 "A smartphone battery swap takes approximately 25 to 35 minutes on our static-safe workbench. Technicians test charge acceptance, thermals, and BMS calibration before handoff.",
  },
  {
- question:"Do your replacement batteries show 100% health in iOS settings?",
+ question:"Do your replacement batteries show maximum capacity in iOS settings?",
  answer:
 "Yes. For Apple iPhones, we calibrate replacement high-cycle battery cells or transfer the original BMS controller flex so your device recognizes maximum battery capacity without non-genuine warning popups.",
  },
@@ -62,7 +62,7 @@ const FAQS = [
  {
  question:"Phone ki battery jaldi khatam ho rahi hai: Battery change karne me kitna time lagta hai?",
  answer:
-"Battery replacement sirf 25 se 35 minute me ho jata hai. Hum Grade-A OEM certified cells install karte hain jisse aapke phone ka battery backup bilkul naye jaisa ho jata hai aur 90-day Priority warranty milti hai.",
+"Battery replacement sirf 25 se 35 minute me ho jata hai. Hum Grade-A certified cells install karte hain jisse aapke phone ka battery backup behtar ho jata hai aur 90-day Priority warranty milti hai.",
  },
 ];
 
@@ -76,11 +76,6 @@ export const Route = createFileRoute("/battery-replacement")({
  name:"description",
  content:
 "Phone ki battery kharab hai ya jaldi drain hoti hai? Fast phone battery replacement within 30 mins for iPhone, Samsung, OnePlus & Xiaomi with 90-day warranty & free doorstep pickup.",
- },
- {
- name:"keywords",
- content:
-"phone ki battery kharab hai, mobile battery draining fast, phone battery replacement, mobile battery replacement near me, phone battery change, mobile battery change, phone battery problem, phone battery not charging",
  },
  {
  property:"og:title",
@@ -194,7 +189,7 @@ function BatteryReplacementPage() {
  </div>
  <div className="flex items-center gap-2">
  <BatteryCharging className="w-4 h-4 text-brand" />
- <span>100% Health Recalibration</span>
+ <span>Full Health Recalibration</span>
  </div>
  </div>
  </div>

@@ -43,7 +43,7 @@ const QUESTIONS: Question[] = [
     title: "What is your main priority with this device?",
     subtitle: "We will customize our recommendation to your goal.",
     options: [
-      { label: "Revive phone and keep all data", desc: "Lab repair prioritized with 100% data preservation.", score: 30, icon: "" },
+      { label: "Revive phone and keep all data", desc: "Lab repair prioritized with data preservation.", score: 30, icon: "" },
       { label: "Cash out and sell it as-is", desc: "Instant buyout offer with free prepaid mailer.", score: 25, icon: "" },
       { label: "Trade it in towards a new phone", desc: "Apply full trade-in value as instant store credit.", score: 28, icon: "️" },
     ],
@@ -163,8 +163,8 @@ export function DiagnosticWizard() {
                   <span className="text-4xl font-black text-brand mt-2 block">{revivalProbability}%</span>
                 </div>
                 <div className="rounded-2xl bg-white border border-line p-5 text-center shadow-sm">
-                  <span className="text-[13px] font-bold text-muted uppercase">Data Safe</span>
-                  <span className="text-4xl font-black text-brand mt-2 block">100%</span>
+                  <span className="text-[13px] font-bold text-muted uppercase">Data Handling</span>
+                  <span className="text-2xl font-bold text-brand mt-2 block">Prioritized</span>
                 </div>
               </div>
             </div>

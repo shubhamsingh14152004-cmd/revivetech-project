@@ -25,7 +25,7 @@ import heroPhone from"../assets/hero-phone.jpg";
 const REALME_SERVICES = [
  {
  title:"120Hz Ultra Smooth AMOLED Screen Replacement",
- desc:"Vibrant AMOLED and IPS displays with 100% responsive touch digitizer and optical in-display fingerprint scanner calibration.",
+ desc:"Vibrant AMOLED and IPS displays with responsive touch digitizer and optical in-display fingerprint scanner calibration.",
  time:"30 - 45 Mins",
  warranty:"90-Day Priority Warranty",
  },
@@ -77,11 +77,6 @@ export const Route = createFileRoute("/realme-repair")({
  name:"description",
  content:
 "Expert Realme phone repair. AMOLED screen replacement, SuperDart charging port & battery swap for Realme GT, Narzo & Pro series. 90-day warranty & free doorstep pickup.",
- },
- {
- name:"keywords",
- content:
-"Realme repair, Realme repair near me, Realme screen replacement, Realme service center, Realme battery replacement, Realme charging port repair, Realme GT repair, Realme Narzo repair",
  },
  {
  property:"og:title",

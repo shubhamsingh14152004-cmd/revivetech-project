@@ -96,11 +96,6 @@ export const Route = createFileRoute("/android-repair")({
 "Expert Android phone repair. Fast screen replacement, battery swap, fast charging sub-board & motherboard CPU reballing for OnePlus, Xiaomi, Vivo, Oppo, Realme & Pixel.",
  },
  {
- name:"keywords",
- content:
-"Android phone repair, Xiaomi repair, OnePlus repair, Vivo repair, Oppo repair, Realme repair, Motorola repair, Google Pixel repair, POCO repair, Android screen replacement, Android battery replacement",
- },
- {
  property:"og:title",
  content:"Android Phone Repair — OnePlus, Xiaomi, Vivo, Oppo, Realme, Pixel | Revora",
  },

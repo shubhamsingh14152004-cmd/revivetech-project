@@ -22,11 +22,6 @@ export const Route = createFileRoute("/terms")({
 "Revora Terms of Service: Device trade-in valuation terms, ownership verification requirements, doorstep repair conditions, and 90-Day Priority Warranty terms.",
       },
       {
-        name:"keywords",
-        content:
-"Revora terms of service, phone trade in terms, mobile repair warranty, 90 day repair warranty India, phone buyback terms",
-      },
-      {
         property:"og:title",
         content:"Terms of Service & 90-Day Warranty Policy — Revora",
       },

@@ -32,12 +32,12 @@ const XIAOMI_SERVICES = [
  {
  title:"POCO & Redmi CPU Reballing (Sudden Death Fix)",
  desc:"Specialized micro-BGA reballing for POCO X3, X3 Pro, and Redmi Note devices suffering from sudden black screen reboot loops.",
- time:"Same-Day / 24h",
+ time:"Prompt Service / 24h",
  warranty:"90-Day Priority Warranty",
  },
  {
  title:"AMOLED / DotDisplay Screen Replacement",
- desc:"120Hz AMOLED panels with accurate colors, high brightness, and 100% in-display fingerprint and touch digitizer calibration.",
+ desc:"120Hz AMOLED panels with accurate colors, high brightness, and functional in-display fingerprint and touch digitizer calibration.",
  time:"30 - 45 Mins",
  warranty:"90-Day Priority Warranty",
  },
@@ -56,7 +56,7 @@ const XIAOMI_SERVICES = [
  {
  title:"MIUI / HyperOS Restart Loop Fix",
  desc:"Motherboard PMIC and eMMC / UFS flash storage repair for devices stuck on the Mi or HyperOS boot logo.",
- time:"Same-Day",
+ time:"Prompt Service upon diagnosis",
  warranty:"90-Day Priority Warranty",
  },
 ];
@@ -94,11 +94,6 @@ export const Route = createFileRoute("/xiaomi-repair")({
  name:"description",
  content:
 "Expert Xiaomi, Redmi & POCO phone repair. POCO X3 CPU reballing, AMOLED screen replacement, 120W HyperCharge port & battery swap. 90-day warranty & doorstep service.",
- },
- {
- name:"keywords",
- content:
-"Xiaomi repair, Redmi repair, POCO repair, Xiaomi service center, Redmi screen replacement, POCO CPU reballing, POCO X3 dead repair, Redmi battery replacement, Xiaomi repair near me",
  },
  {
  property:"og:title",

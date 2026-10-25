@@ -66,11 +66,6 @@ export const Route = createFileRoute("/sell-damaged-phone")({
 "Sell your damaged, broken, cracked or non-working mobile phone with WhatsApp valuation. Top valuation for shattered screens, water damage, and dead phones with free doorstep pickup.",
  },
  {
- name:"keywords",
- content:
-"sell damaged phone, sell broken phone, sell cracked phone, sell dead phone, sell dead mobile, sell dead phone near me, sell broken mobile phone, sell damaged mobile phone, sell phone that won't turn on, sell non working phone, sell faulty mobile phone, toota phone becho, kharab phone becho, band phone becho",
- },
- {
  property:"og:title",
  content:"Sell Damaged & Broken Phone for Cash | Revora",
  },

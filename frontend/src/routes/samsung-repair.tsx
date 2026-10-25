@@ -111,18 +111,13 @@ export const Route = createFileRoute("/samsung-repair")({
 "Official-grade Samsung Galaxy phone repair. Dynamic AMOLED screens, green line laser repair, Z Fold/Flip hinge fix & battery swap. 90-day warranty & doorstep service.",
  },
  {
- name:"keywords",
- content:
-"Samsung repair near me, Samsung phone repair, Samsung Galaxy screen replacement, Samsung battery replacement, Samsung green line fix, Galaxy S24 repair, Galaxy Z Fold repair, fix Samsung phone",
- },
- {
  property:"og:title",
  content:"Samsung Repair Near Me — Galaxy Screen, Green Line & Battery Fix | Revora",
  },
  {
  property:"og:description",
  content:
-"Precision repairs for Samsung Galaxy S, Fold, Flip, and A series. 100% genuine AMOLED, ultrasonic fingerprint retention, 90-day warranty.",
+"Precision repairs for Samsung Galaxy S, Fold, Flip, and A series. High-grade AMOLED displays, ultrasonic fingerprint retention, 90-day warranty.",
  },
  {
  property:"og:url",
@@ -196,7 +191,7 @@ function SamsungRepairPage() {
  </h1>
 
  <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed">
- From flagship Galaxy S24 Ultra screens and Z Fold flexible displays to green line laser fixes and fast-charging port replacements, Revora provides lab-grade Samsung repairs with 100% functional fingerprint calibration.
+ From flagship Galaxy S24 Ultra screens and Z Fold flexible displays to green line laser fixes and fast-charging port replacements, Revora provides careful Samsung repairs with functional fingerprint calibration.
  </p>
 
  <div className="mt-8 flex flex-wrap items-center justify-center gap-4">

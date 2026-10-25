@@ -62,10 +62,6 @@ export const Route = createFileRoute("/doorstep-mobile-repair-bandra")({
         content: "Doorstep mobile phone repair & dead phone buyback in Bandra West, Hill Road, Khar & BKC. Free doorstep service, 90-day warranty, and instant UPI payment.",
       },
       {
-        name: "keywords",
-        content: "doorstep mobile repair Bandra, phone repair BKC, mobile repair Bandra West, sell dead phone Bandra, iPhone screen repair Hill Road, mobile buyback BKC Mumbai",
-      },
-      {
         property: "og:title",
         content: "Doorstep Mobile Repair & Buyback in Bandra & BKC | Revora",
       },
@@ -192,7 +188,7 @@ function LocalityPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Truck className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation is 100% free with zero hidden charges.</span>
+                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation has zero hidden charges.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-brand shrink-0 mt-0.5" />

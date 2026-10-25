@@ -34,7 +34,7 @@ const FAQS = [
  {
  question:"How does Doorstep Mobile Repair work with Revora?",
  answer:
-"It is 100% hassle-free: 1) Book your repair online or call/WhatsApp us at 8591770877. 2) Our verified lab technician visits your home or office in Mumbai at your selected time. 3) The technician diagnoses your device and completes the fix (screen, battery, port, or speaker) in 30 to 45 minutes right in front of you.",
+"The process is straightforward: 1) Book your repair online or call/WhatsApp us at 8591770877. 2) Our verified technician visits your home or office in Mumbai at your selected time. 3) The technician diagnoses your device and completes the service right in front of you.",
  },
  {
  question:"Are there any doorstep pickup or visiting charges?",
@@ -44,7 +44,7 @@ const FAQS = [
  {
  question:"What is the Free Glass Protector and Cover offer?",
  answer:
-"For every screen or hardware repair booked with us, you receive a complimentary high-quality 9H tempered glass screen protector and a protective phone cover installed free of charge.",
+"Ask our team about current promotional accessory offers when booking your repair. Where available for your specific model, promotional screen protectors or covers may be provided.",
  },
  {
  question:"Do you offer warranty on doorstep repairs?",
@@ -68,11 +68,6 @@ export const Route = createFileRoute("/doorstep-mobile-repair")({
  name:"description",
  content:
 "Book doorstep mobile phone repair in Mumbai & across India. Screen replacement, battery repair & charging port fix at your location. Free tempered glass, cover & 90-day warranty.",
- },
- {
- name:"keywords",
- content:
-"doorstep mobile repair, mobile repair at home, phone repair near me, mobile repair near me, mobile repair service near me, mobile repair service, broken phone repair, screen replacement, battery replacement, charging port repair, phone repair Mumbai, mobile repair Mumbai",
  },
  {
  property:"og:title",

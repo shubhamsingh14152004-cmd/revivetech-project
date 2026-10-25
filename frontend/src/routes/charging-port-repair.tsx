@@ -77,11 +77,6 @@ export const Route = createFileRoute("/charging-port-repair")({
 "Mobile charge nahi ho raha? Fast phone charging port repair & USB-C / Lightning replacement. Fix loose jack & moisture errors with precision diagnostics with 90-day warranty.",
  },
  {
- name:"keywords",
- content:
-"mobile charge nahi ho raha, phone charging problem, mobile charging problem, phone not charging, charging jack repair, charging connector repair, phone charging socket repair, charging port repair near me, USB-C port replacement",
- },
- {
  property:"og:title",
  content:"Phone Charging Port Repair Near Me — Mobile Charge Nahi Ho Raha | Revora",
  },

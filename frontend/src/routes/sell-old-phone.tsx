@@ -66,12 +66,7 @@ export const Route = createFileRoute("/sell-old-phone")({
  {
  name:"description",
  content:
-"Sell your old mobile phone for the best value. Free doorstep evaluation in Mumbai & India, instant UPI payment, and 100% certified data wipe. Value your used phone now.",
- },
- {
- name:"keywords",
- content:
-"sell old mobile phone, sell old phone, sell used mobile phone, sell used phone, sell second hand mobile, sell old smartphone, sell my old phone, sell my mobile phone, sell mobile phone online, sell phone near me, sell old phone near me, mobile phone buyers near me, used phone buyers near me, purana phone becho, purana mobile becho, purana phone sell karo, purana mobile sell karo",
+"Sell your old mobile phone for the best value. Free doorstep evaluation in Mumbai & India, instant UPI payment, and certified data wipe. Value your used phone now.",
  },
  {
  property:"og:title",
@@ -80,7 +75,7 @@ export const Route = createFileRoute("/sell-old-phone")({
  {
  property:"og:description",
  content:
-"Sell your old or second-hand smartphone with doorstep evaluation. Schedule free doorstep evaluation, enjoy instant UPI payment, and 100% certified data erasure with Revora.",
+"Sell your old or second-hand smartphone with doorstep evaluation. Schedule free doorstep evaluation, enjoy instant UPI payment, and certified data erasure with Revora.",
  },
  {
  property:"og:url",

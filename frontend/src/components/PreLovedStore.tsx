@@ -27,7 +27,7 @@ interface PreLovedDevice {
 }
 
 const DEVICES: PreLovedDevice[] = [
-  { id: "dev-1", brand: "apple", name: "iPhone 15 Pro Max", color: "Natural Titanium", storage: "256GB", price: 68999, originalPrice: 99999, grade: "A+", gradeLabel: "Flawless", batteryHealth: 100, imageEmoji: "", features: ["100% Battery", "Original Box", "1-Yr Shield"] },
+  { id: "dev-1", brand: "apple", name: "iPhone 15 Pro Max", color: "Natural Titanium", storage: "256GB", price: 68999, originalPrice: 99999, grade: "A+", gradeLabel: "Flawless", batteryHealth: 100, imageEmoji: "", features: ["Tested Battery", "Original Box", "1-Yr Shield"] },
   { id: "dev-2", brand: "apple", name: "iPhone 14 Pro", color: "Deep Purple", storage: "128GB", price: 47999, originalPrice: 79999, grade: "A+", gradeLabel: "Pristine", batteryHealth: 98, imageEmoji: "", features: ["New Battery", "120Hz", "1-Yr Shield"] },
   { id: "dev-3", brand: "samsung", name: "Galaxy S24 Ultra", color: "Titanium Gray", storage: "512GB", price: 64999, originalPrice: 114999, grade: "A+", gradeLabel: "Mint", batteryHealth: 100, imageEmoji: "🪐", features: ["S-Pen", "200MP Cam", "1-Yr Shield"] },
   { id: "dev-4", brand: "samsung", name: "Galaxy Z Fold 5", color: "Phantom Black", storage: "256GB", price: 54999, originalPrice: 144999, grade: "A", gradeLabel: "Inspected Hinge", batteryHealth: 96, imageEmoji: "", features: ["Factory Resealed", "Armor Frame", "1-Yr Shield"] },
@@ -204,7 +204,7 @@ export function PreLovedStore() {
               <div className="flex justify-between items-center text-[14px] font-bold"><span className="text-muted">Display & Digitizer:</span><span className="flex items-center gap-1.5 text-brand"><Check className="h-4 w-4" /> Pass</span></div>
               <div className="flex justify-between items-center text-[14px] font-bold"><span className="text-muted">Battery Health:</span><span className="text-brand">{quickViewItem.batteryHealth}%</span></div>
               <div className="flex justify-between items-center text-[14px] font-bold"><span className="text-muted">Connectivity (5G/Wi-Fi):</span><span className="flex items-center gap-1.5 text-brand"><Check className="h-4 w-4" /> Pass</span></div>
-              <div className="flex justify-between items-center text-[14px] font-bold"><span className="text-muted">IMEI Clean:</span><span className="flex items-center gap-1.5 text-brand"><Check className="h-4 w-4" /> 100% Clean</span></div>
+              <div className="flex justify-between items-center text-[14px] font-bold"><span className="text-muted">IMEI Clean:</span><span className="flex items-center gap-1.5 text-brand"><Check className="h-4 w-4" /> Verified Clean</span></div>
             </div>
 
             <div className="mt-8 flex items-center justify-between border-t border-line pt-6">

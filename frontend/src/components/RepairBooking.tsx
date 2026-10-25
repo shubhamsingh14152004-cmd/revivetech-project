@@ -33,7 +33,7 @@ interface RepairIssue {
 
 const REPAIR_ISSUES: RepairIssue[] = [
   { id: "screen", name: "Screen & OLED", desc: "Original grade HDR panel, water seal.", timeMins: 35 },
-  { id: "battery", name: "Battery Replacement", desc: "100% genuine cycle-zero cell.", timeMins: 25 },
+  { id: "battery", name: "Battery Replacement", desc: "High capacity cycle-zero cell.", timeMins: 25 },
   { id: "water", name: "Liquid Damage", desc: "Ultrasonic wash & component dry-out.", timeMins: 60 },
   { id: "charging", name: "Charging Port", desc: "Fixes loose port & internal mic lines.", timeMins: 30 },
   { id: "camera", name: "Rear Camera / Lens", desc: "OIS sensor and glass lens cover.", timeMins: 40 },
@@ -203,11 +203,11 @@ export function RepairBooking() {
         <div>
           <div className="inline-flex items-center gap-2 rounded-full bg-brand-50 px-4 py-1.5 text-[13px] font-bold text-brand border border-brand-200">
             <Wrench className="h-4 w-4" />
-            Same-Day Lab Repair
+            Prompt Lab Repair
           </div>
           <h3 className="text-2xl md:text-3xl font-bold mt-4 text-ink">Book Certified Repair</h3>
           <p className="text-[15px] text-muted mt-2 max-w-xl leading-relaxed">
-            Original OEM grade parts, 90-day warranty, transparent pricing.
+            Tested quality parts, 90-day warranty, transparent pricing.
           </p>
         </div>
 

@@ -3,6 +3,7 @@ import { SiteHeader } from "../components/SiteHeader";
 import { SiteFooter } from "../components/SiteFooter";
 import { SeoJsonLd, getBreadcrumbSchema, SITE_URL } from "../components/SeoJsonLd";
 import { ExperienceHighlights } from "../components/ExperienceHighlights";
+import { siteConfig, telHref, mailtoHref } from "../config/siteConfig";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -13,7 +14,6 @@ export const Route = createFileRoute("/about")({
         content:
           "Learn about Revora’s mobile repair services in Mumbai, Navi Mumbai and Thane, backed by 7+ years of expertise and 1,200+ repairs completed.",
       },
-      { name: "keywords", content: "about Revora, mobile repair Mumbai, phone repair services" },
       { property: "og:title", content: "About Revora | Mobile Repair in Mumbai" },
       {
         property: "og:description",
@@ -76,6 +76,52 @@ function AboutPage() {
             </p>
           </article>
         </section>
+
+        {/* Revora at a glance (GEO / AEO facts table) */}
+        <section aria-labelledby="revora-glance" className="mb-14 rounded-3xl bg-white p-6 sm:p-8 border border-line shadow-xs">
+          <h2 id="revora-glance" className="text-2xl font-bold text-ink mb-6 text-center sm:text-left">
+            Revora at a glance
+          </h2>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-sm text-ink border-collapse">
+              <tbody>
+                <tr className="border-b border-line">
+                  <th scope="row" className="py-3.5 pr-4 font-semibold text-muted w-1/3">Core Services</th>
+                  <td className="py-3.5 pl-4">Mobile phone repair (screen, battery, charging port) &amp; dead phone buyback</td>
+                </tr>
+                <tr className="border-b border-line">
+                  <th scope="row" className="py-3.5 pr-4 font-semibold text-muted">Primary Service Area</th>
+                  <td className="py-3.5 pl-4">{siteConfig.serviceAreas.join(", ")}</td>
+                </tr>
+                <tr className="border-b border-line">
+                  <th scope="row" className="py-3.5 pr-4 font-semibold text-muted">Operating Hours</th>
+                  <td className="py-3.5 pl-4">{siteConfig.hours}</td>
+                </tr>
+                <tr className="border-b border-line">
+                  <th scope="row" className="py-3.5 pr-4 font-semibold text-muted">Payment Methods</th>
+                  <td className="py-3.5 pl-4">{siteConfig.paymentAccepted}</td>
+                </tr>
+                <tr className="border-b border-line">
+                  <th scope="row" className="py-3.5 pr-4 font-semibold text-muted">Repair Warranty</th>
+                  <td className="py-3.5 pl-4">{siteConfig.warrantyDays}-day warranty on replacement parts</td>
+                </tr>
+                <tr className="border-b border-line">
+                  <th scope="row" className="py-3.5 pr-4 font-semibold text-muted">Data Handling</th>
+                  <td className="py-3.5 pl-4">NIST 800-88 sanitization standards &amp; physical chip decommissioning for non-booting devices</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-3.5 pr-4 font-semibold text-muted">Direct Support</th>
+                  <td className="py-3.5 pl-4">
+                    <a href={telHref()} className="text-brand font-medium hover:underline mr-4">{siteConfig.phoneDisplay}</a>
+                    <a href={mailtoHref()} className="text-brand font-medium hover:underline">{siteConfig.email}</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 text-xs text-muted">Last verified: October 2026.</p>
+        </section>
+
         <section className="mb-14 rounded-3xl bg-white p-8 border border-line shadow-xs text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-ink">Talk to Revora</h2>
           <p className="text-sm text-muted mt-3">

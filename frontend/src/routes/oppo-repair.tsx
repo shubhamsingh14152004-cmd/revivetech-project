@@ -38,12 +38,12 @@ const OPPO_SERVICES = [
  {
  title:"MariSilicon / Snapdragon Logic Board Repair",
  desc:"Micro-soldering repair for audio ICs, power ICs, and camera signal processing chips on Reno and Find series devices.",
- time:"Same-Day / 24h",
+ time:"Prompt Service / 24h",
  warranty:"90-Day Priority Warranty",
  },
  {
  title:"High-Cycle Battery Replacement",
- desc:"Fresh lithium-ion polymer cells tested for 1,600+ charge cycles with factory battery health stats and zero swelling.",
+ desc:"Fresh lithium-ion polymer cells with stable battery health stats and zero swelling.",
  time:"30 Mins",
  warranty:"90-Day Priority Warranty",
  },
@@ -77,11 +77,6 @@ export const Route = createFileRoute("/oppo-repair")({
  name:"description",
  content:
 "Expert Oppo phone repair. Curved AMOLED screen replacement, SuperVOOC charge port & battery swap for Reno & Find series. 90-day warranty & free doorstep pickup.",
- },
- {
- name:"keywords",
- content:
-"Oppo repair, Oppo repair near me, Oppo screen replacement, Oppo service center, Oppo SuperVOOC repair, Oppo Reno repair, Oppo battery replacement, Oppo Find X repair",
  },
  {
  property:"og:title",

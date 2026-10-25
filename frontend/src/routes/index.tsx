@@ -5,7 +5,7 @@ import { TradeInCalculator } from"../components/TradeInCalculator";
 import { DiagnosticWizard } from"../components/DiagnosticWizard";
 import { FaqSection } from"../components/FaqSection";
 import { ExperienceHighlights } from "../components/ExperienceHighlights";
-import { CustomerNames } from "../components/CustomerNames";
+import { CustomerReviewSlider } from "../components/CustomerReviewSlider";
 import { FloatingDock } from"../components/FloatingDock";
 import { WhatsAppIcon } from"../components/WhatsAppIcon";
 import { api } from"../services/api";
@@ -45,26 +45,21 @@ export const Route = createFileRoute("/")({
  head: () => ({
     meta: [
       {
-        title: "Expert Mobile Repair Services | Revora Mumbai",
+        title: "Phone Repair & Dead Phone Buyback | Revora Mumbai",
       },
       {
         name: "description",
         content:
-          "With over 7 years of mobile repair expertise and 1,200+ repairs completed, we focus on reliable service, quality workmanship, and customer satisfaction.",
-      },
-      {
-        name: "keywords",
-        content:
-          "Revora, phone repair Mumbai, doorstep mobile repair, sell dead phone Mumbai, dead phone buyback",
+          "Doorstep mobile repair and dead phone buyback in Mumbai, Navi Mumbai, and Thane. Screen replacement, battery swaps, fair evaluations, and instant UPI transfers.",
       },
       {
         property: "og:title",
-        content: "Expert Mobile Repair Services | Revora Mumbai",
+        content: "Phone Repair & Dead Phone Buyback | Revora Mumbai",
       },
       {
         property: "og:description",
         content:
-          "With over 7 years of mobile repair expertise and 1,200+ repairs completed, we focus on reliable service, quality workmanship, and customer satisfaction.",
+          "Doorstep mobile repair and dead phone buyback in Mumbai, Navi Mumbai, and Thane. Screen replacement, battery swaps, fair evaluations, and instant UPI transfers.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.sellrepairphone.org/" },
@@ -72,12 +67,12 @@ export const Route = createFileRoute("/")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Revora | Sell Old Phones & Doorstep Mobile Repair",
+        content: "Phone Repair & Dead Phone Buyback | Revora Mumbai",
       },
       {
         name: "twitter:description",
         content:
-          "Sell your smartphone or book doorstep mobile repair with Revora across Mumbai, Navi Mumbai and Thane. Request a direct quote and pickup on WhatsApp.",
+          "Doorstep mobile repair and dead phone buyback in Mumbai, Navi Mumbai, and Thane. Screen replacement, battery swaps, fair evaluations, and instant UPI transfers.",
       },
       { name: "twitter:image", content: "https://www.sellrepairphone.org/images/revora-logo-horizontal.png" },
     ],
@@ -356,7 +351,7 @@ function Index() {
  <FaqSection />
  </section>
 
- <CustomerNames />
+ <CustomerReviewSlider />
 
  {/* SECTION 9: Quote and service enquiry form */}
  <section id="quote" className="mx-auto max-w-6xl px-5 py-12 scroll-mt-24">

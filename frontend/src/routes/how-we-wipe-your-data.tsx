@@ -10,9 +10,9 @@ export const Route = createFileRoute("/how-we-wipe-your-data")({
   head: () => ({
     meta: [
       { title: "How We Wipe Your Data Before Buying Your Phone | Revora" },
-      { name: "description", content: "Learn how Revora ensures 100% data security using military-grade NIST 800-88 wipes and physical memory destruction for dead phones." },
+      { name: "description", content: "Learn how Revora approaches data security using NIST 800-88 sanitization guidelines and physical memory decommissioning for dead phones." },
       { property: "og:title", content: "How We Wipe Your Data Before Buying Your Phone | Revora" },
-      { property: "og:description", content: "Learn how Revora ensures 100% data security using military-grade NIST 800-88 wipes and physical memory destruction for dead phones." },
+      { property: "og:description", content: "Learn how Revora approaches data security using NIST 800-88 sanitization guidelines and physical memory decommissioning for dead phones." },
       { property: "og:url", content: `${SITE_URL}/how-we-wipe-your-data` },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -31,7 +31,7 @@ function DataWipePage() {
     "@type": "Article",
     "@id": `${SITE_URL}/how-we-wipe-your-data#article`,
     headline: "How We Wipe Your Data Before Buying Your Phone",
-    description: "Learn how Revora ensures 100% data security using military-grade NIST 800-88 wipes.",
+    description: "Learn how Revora approaches data security using NIST 800-88 sanitization standards.",
     author: { "@type": "Organization", name: siteConfig.brandName },
     publisher: { "@id": `${SITE_URL}/#org` },
     datePublished: "2026-10-09T00:00:00+00:00",
@@ -58,16 +58,16 @@ function DataWipePage() {
           </h1>
 
           <p className="text-[16px] md:text-[18px] text-ink leading-relaxed font-medium bg-brand-50 border border-brand-200 p-6 rounded-2xl mb-10">
-            <strong>Revora</strong> ensures your data is permanently destroyed before any phone is reused or recycled. For working devices, we use a <strong>NIST 800-88 military-grade 3-pass hardware wipe</strong>. For dead devices that cannot be turned on, the <strong>NAND flash memory chip is physically destroyed</strong>.
+            <strong>Revora</strong> follows strict data sanitization processes before any device is processed or recycled. For working devices, we follow <strong>NIST 800-88 Clear and Purge sanitization standards</strong> with cryptographic hardware wiping. For dead devices where storage chips do not power on, the <strong>NAND flash memory unit is physically decommissioned</strong>.
           </p>
 
           <div className="mb-10 overflow-hidden rounded-2xl border border-line bg-white shadow-sm">
             <table className="w-full text-left text-[14px] md:text-[15px]">
               <tbody>
-                <tr className="border-b border-line"><th className="bg-background py-4 px-6 w-1/3 font-bold text-ink">Working Phones</th><td className="py-4 px-6 text-muted">NIST 800-88 Military-Grade Wipe</td></tr>
-                <tr className="border-b border-line"><th className="bg-background py-4 px-6 font-bold text-ink">Dead Phones</th><td className="py-4 px-6 text-muted">Physical Destruction of Memory Chip</td></tr>
+                <tr className="border-b border-line"><th className="bg-background py-4 px-6 w-1/3 font-bold text-ink">Working Phones</th><td className="py-4 px-6 text-muted">NIST 800-88 Sanitization & Hardware Reset</td></tr>
+                <tr className="border-b border-line"><th className="bg-background py-4 px-6 font-bold text-ink">Dead Phones</th><td className="py-4 px-6 text-muted">Physical Decommissioning of Storage Chip</td></tr>
                 <tr className="border-b border-line"><th className="bg-background py-4 px-6 font-bold text-ink">Cloud Accounts</th><td className="py-4 px-6 text-muted">Assistance provided to safely sign out of iCloud/Google accounts</td></tr>
-                <tr><th className="bg-background py-4 px-6 font-bold text-ink">Data Recovery</th><td className="py-4 px-6 text-muted">100% impossible post-wipe</td></tr>
+                <tr><th className="bg-background py-4 px-6 font-bold text-ink">Data Protection</th><td className="py-4 px-6 text-muted">Full multi-step overwrite and sanitization verification</td></tr>
               </tbody>
             </table>
           </div>

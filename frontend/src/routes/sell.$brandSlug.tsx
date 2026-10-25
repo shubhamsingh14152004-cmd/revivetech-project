@@ -138,7 +138,7 @@ function SellBrandComponent() {
               </div>
               <h3 className="text-xl font-bold text-ink mb-3">Secure Data Wipe</h3>
               <p className="text-[15px] text-muted leading-relaxed">
-                We ensure 100% of your personal data is securely wiped before the device is processed.
+                We ensure all personal data is securely sanitized using NIST-standard procedures before the device is processed.
               </p>
             </div>
           </div>

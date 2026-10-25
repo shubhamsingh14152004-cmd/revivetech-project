@@ -62,10 +62,6 @@ export const Route = createFileRoute("/doorstep-mobile-repair-borivali")({
         content: "Doorstep mobile phone repair & dead phone buyback in Borivali West, IC Colony & Kandivali. 90-day warranty, tested parts, and instant UPI payment on the spot.",
       },
       {
-        name: "keywords",
-        content: "doorstep mobile repair Borivali, phone repair Borivali West, mobile repair IC Colony, sell dead phone Borivali, iPhone repair Kandivali, band phone becho Borivali",
-      },
-      {
         property: "og:title",
         content: "Doorstep Mobile Repair & Buyback in Borivali | Revora",
       },
@@ -192,7 +188,7 @@ function LocalityPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Truck className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation is 100% free with zero hidden charges.</span>
+                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation has zero hidden charges.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-brand shrink-0 mt-0.5" />

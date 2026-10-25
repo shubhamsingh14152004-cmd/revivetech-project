@@ -66,11 +66,6 @@ export const Route = createFileRoute("/sell-water-damaged-phone")({
           "Sell water-damaged or liquid-submerged smartphones in Mumbai, Thane & Navi Mumbai. Direct valuation, free doorstep pickup, and instant UPI payment.",
       },
       {
-        name: "keywords",
-        content:
-          "sell water damaged phone, liquid damage phone buyback, sell wet phone, phone dropped in water sell, water damage mobile buyer Mumbai, band phone becho",
-      },
-      {
         property: "og:title",
         content: "Sell Water Damaged Phone | Liquid Damage Buyback | Revora",
       },

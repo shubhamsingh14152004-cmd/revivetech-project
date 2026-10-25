@@ -39,11 +39,6 @@ export const Route = createFileRoute("/contact")({
 "Contact Revora about phone repair and buyback services in Mumbai, Navi Mumbai, and Thane. Call, WhatsApp, or email our team to confirm availability.",
  },
  {
- name:"keywords",
- content:
-"contact Revora, phone repair contact, phone repair customer care, doorstep mobile repair pickup, sell phone contact number, mobile repair helpline",
- },
- {
  property:"og:title",
  content:"Contact Revora | Phone Repair & Buyback Support",
  },
@@ -114,7 +109,7 @@ function ContactPage() {
  setTicketRef(genRef);
  setFormSubmitted(true);
  toast.success(` Inquiry Registered! Ref #${genRef}`, {
- description:"Our technical team will call or WhatsApp you within 2 hours.",
+ description:"Our technical team will call or WhatsApp you shortly.",
  });
  } catch (err: any) {
  toast.error("Submission Error", {
@@ -231,10 +226,10 @@ function ContactPage() {
  <div className="p-5 rounded-2xl bg-brand-tint/50 border border-brand/30 space-y-3">
  <div className="flex items-center gap-2 text-sm font-semibold text-ink">
  <Truck className="w-4 h-4 text-brand" />
- <span>Nationwide Doorstep Courier & Service Desk Processing</span>
+ <span>Regional Service Coverage &amp; Pickup</span>
  </div>
  <p className="text-xs text-muted leading-relaxed">
- Revora operates a centralized high-tech ISO repair laboratory with pan-India insured courier pickup and local express doorstep technician visits. Every parcel is tamper-sealed and insured end-to-end.
+ Revora provides phone repair support and dead-phone buyback evaluation across Mumbai, Navi Mumbai, and Thane. Contact our team to confirm current technician availability for your area.
  </p>
  </div>
  </div>
@@ -244,7 +239,7 @@ function ContactPage() {
  <div className="bg-white border border-line p-6 sm:p-8 rounded-2xl shadow-xs">
  <h2 className="text-xl font-bold text-ink mb-2">Send Us an Inquiry</h2>
  <p className="text-xs sm:text-sm text-muted mb-6">
- Fill out the form below and an engineer will reply within 2 hours.
+ Fill out the form below and our team will get back to you promptly.
  </p>
 
  {formSubmitted ? (

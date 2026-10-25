@@ -65,11 +65,6 @@ export const Route = createFileRoute("/dead-phone-repair")({
 "Phone chalu nahi ho raha? Expert dead phone repair service. Motherboard micro-soldering, power IC repair & data recovery for iPhone, Samsung & Android. 90-day warranty & free doorstep pickup.",
  },
  {
- name:"keywords",
- content:
-"dead phone repair, dead mobile repair, band phone repair, band phone thik karna, phone chalu nahi ho raha repair, mobile not turning on repair, dead phone repair near me, phone motherboard repair, mobile IC repair, phone dead ho gaya repair",
- },
- {
  property:"og:title",
  content:"Dead Phone Repair Near Me — Band Phone Thik Karna | Revora",
  },
@@ -173,7 +168,7 @@ function DeadPhoneRepairPage() {
  <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm text-slate-600">
  <div className="flex items-center gap-2">
  <Clock className="w-4 h-4 text-brand" />
- <span>Same-Day Short Isolation</span>
+ <span>Component Short Isolation</span>
  </div>
  <div className="flex items-center gap-2">
  <ShieldCheck className="w-4 h-4 text-brand" />

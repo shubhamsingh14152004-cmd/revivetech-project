@@ -70,11 +70,6 @@ export const Route = createFileRoute("/sell-phone")({
 "Sell a dead phone that will not power on. Revora serves Mumbai, Navi Mumbai, and Thane; contact us to confirm assessment availability.",
  },
  {
- name:"keywords",
- content:
-"sell dead phone Mumbai, dead phone buyback Mumbai, sell phone that will not turn on, dead mobile buyer Mumbai, band phone becho, dead phone price",
- },
- {
  property:"og:title",
  content:"Sell a Dead Phone in Mumbai | Revora Buyback",
  },

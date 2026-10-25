@@ -27,7 +27,7 @@ export const siteConfig = {
     googleBusiness: "https://g.page/revoraindia",
   },
   team: [
-    { name: "Rahul Sharma", role: "Master Technician" },
+    { name: "Rahul Sharma", role: "Senior Technician" },
     { name: "Priya Patel", role: "Quality Assurance Lead" }
   ],
   slots: [

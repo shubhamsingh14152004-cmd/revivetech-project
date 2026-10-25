@@ -61,11 +61,6 @@ export const Route = createFileRoute("/sell-dead-iphone")({
           "Ask about buyback for an iPhone that will not power on in Mumbai, Thane & Navi Mumbai. Contact us to confirm assessment availability and any offer.",
       },
       {
-        name: "keywords",
-        content:
-          "sell dead iPhone, dead iPhone buyback, sell non working iPhone, iPhone motherboard dead sell, band iPhone becho",
-      },
-      {
         property: "og:title",
         content: "Sell Dead iPhone in Mumbai, Thane & Navi Mumbai | Revora",
       },

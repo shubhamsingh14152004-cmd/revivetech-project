@@ -79,11 +79,6 @@ export const Route = createFileRoute("/google-pixel-repair")({
 "Expert Google Pixel repair. Actua OLED screen replacement, fingerprint calibration, camera bar glass repair & battery swap for Pixel 9, 8 & 7. 90-day warranty & free doorstep pickup.",
  },
  {
- name:"keywords",
- content:
-"Google Pixel repair, Pixel repair near me, Google Pixel service center, Pixel screen replacement, Pixel camera bar repair, Pixel battery replacement, Pixel 9 repair, Pixel 8 repair, Pixel 7 repair",
- },
- {
  property:"og:title",
  content:"Google Pixel Repair Near Me — Actua OLED Screen & Camera Fix | Revora",
  },

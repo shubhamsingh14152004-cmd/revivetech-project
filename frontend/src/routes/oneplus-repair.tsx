@@ -32,7 +32,7 @@ const ONEPLUS_SERVICES = [
  {
  title:"OnePlus Green Line Screen Fix",
  desc:"Specialized laser micro-bonding for vertical green or pink lines appearing on OnePlus 9, 10, and 11 series AMOLED displays.",
- time:"Same-Day",
+ time:"Prompt Service upon diagnosis",
  warranty:"90-Day Priority Warranty",
  },
  {
@@ -56,7 +56,7 @@ const ONEPLUS_SERVICES = [
  {
  title:"OxygenOS CrashDump / Motherboard Repair",
  desc:"Qualcomm Snapdragon CPU reballing and Qualcomm crashdump mode recovery for sudden dead OnePlus devices.",
- time:"Same-Day / 24h",
+ time:"Prompt Service / 24h",
  warranty:"90-Day Priority Warranty",
  },
 ];
@@ -94,11 +94,6 @@ export const Route = createFileRoute("/oneplus-repair")({
  name:"description",
  content:
 "Official-grade OnePlus phone repair. Fluid AMOLED screen replacement, green line laser fix, SuperVOOC charge port & battery swap. 90-day warranty & doorstep service.",
- },
- {
- name:"keywords",
- content:
-"OnePlus repair, OnePlus repair near me, OnePlus screen replacement, OnePlus green line fix, OnePlus battery replacement, OnePlus service center, OnePlus charging port repair, OnePlus 12 repair, OnePlus 11 repair",
  },
  {
  property:"og:title",

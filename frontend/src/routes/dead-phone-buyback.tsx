@@ -39,7 +39,7 @@ const FAQS = [
  {
  question:"What about my personal photos and data inside the dead phone?",
  answer:
-"Security is assured. For dead phones where the storage chips cannot boot, our lab recycling process physically de-solders and demagnetizes the NAND flash chip according to NIST 800-88 data destruction standards, rendering prior data 100% unrecoverable.",
+"For dead phones where the storage chips cannot boot, our recycling process physically decommissions the NAND flash memory chip according to NIST 800-88 guidelines to safeguard personal data.",
  },
  {
  question:"Do you buy water-damaged or smashed phones?",
@@ -63,11 +63,6 @@ export const Route = createFileRoute("/dead-phone-buyback")({
  name:"description",
  content:
 "Ask about buyback for a dead phone that will not power on. Revora serves customers in Mumbai, Thane, and Navi Mumbai; contact us to confirm assessment availability and any offer.",
- },
- {
- name:"keywords",
- content:
-"dead phone sell, dead mobile sell, sell dead phone, dead phone becho, band phone becho, kharab phone becho, dead phone buyback, sell dead phone near me, dead phone price, dead phone kaise beche, phone chalu nahi ho raha sell",
  },
  {
  property:"og:title",
