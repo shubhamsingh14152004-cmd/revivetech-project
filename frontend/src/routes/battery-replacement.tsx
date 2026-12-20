@@ -1,3 +1,5 @@
+import { searchServices } from "../content/search-services";
+import { ServiceAnswer, RelatedServices, serviceHead } from "../components/ServiceAnswer";
 import React from"react";
 import { createFileRoute, Link } from"@tanstack/react-router";
 import { SiteHeader } from"../components/SiteHeader";
@@ -43,64 +45,10 @@ const BATTERY_SYMPTOMS = [
  },
 ];
 
-const FAQS = [
- {
- question:"How long does a phone battery replacement take?",
- answer:
-"A smartphone battery swap takes approximately 25 to 35 minutes on our static-safe workbench. Technicians test charge acceptance, thermals, and BMS calibration before handoff.",
- },
- {
- question:"Do your replacement batteries show maximum capacity in iOS settings?",
- answer:
-"Yes. For Apple iPhones, we calibrate replacement high-cycle battery cells or transfer the original BMS controller flex so your device recognizes maximum battery capacity without non-genuine warning popups.",
- },
- {
- question:"Is a swollen phone battery dangerous?",
- answer:
-"Yes! A swollen lithium-ion battery indicates electrolyte breakdown and flammable gas accumulation. Continuing to charge a bulging battery can cause thermal runaway or fire. Do not puncture or press on it; bring it to Revora immediately for safe extraction and eco-disposal.",
- },
- {
- question:"Phone ki battery jaldi khatam ho rahi hai: Battery change karne me kitna time lagta hai?",
- answer:
-"Battery replacement sirf 25 se 35 minute me ho jata hai. Hum Grade-A certified cells install karte hain jisse aapke phone ka battery backup behtar ho jata hai aur 90-day Priority warranty milti hai.",
- },
-];
+const FAQS = searchServices["battery-replacement"].faq.map(([question, answer]) => ({ question, answer }));
 
 export const Route = createFileRoute("/battery-replacement")({
- head: () => ({
- meta: [
- {
- title:"Phone Battery Replacement Near Me — Phone Ki Battery Kharab Hai | Revora",
- },
- {
- name:"description",
- content:
-"Phone ki battery kharab hai ya jaldi drain hoti hai? Fast phone battery replacement within 30 mins for iPhone, Samsung, OnePlus & Xiaomi with 90-day warranty & free doorstep pickup.",
- },
- {
- property:"og:title",
- content:"Phone Battery Replacement Near Me — Phone Ki Battery Kharab Hai | Revora",
- },
- {
- property:"og:description",
- content:
-"Restore all-day battery life. Genuine high-cycle cells installed within 30 minutes with 90-day warranty.",
- },
- {
- property:"og:url",
- content: `${SITE_URL}/battery-replacement`,
- },
- {
- property:"og:image",
- content: `${SITE_URL}/images/hero-phone.jpg`,
- },
- {
- name:"twitter:card",
- content:"summary_large_image",
- },
- ],
- links: [{ rel:"canonical", href: `${SITE_URL}/battery-replacement` }],
- }),
+ head: () => serviceHead("battery-replacement"),
  component: BatteryReplacementPage,
 });
 
@@ -156,6 +104,7 @@ function BatteryReplacementPage() {
  Battery Replacement
  </span>
  </h1>
+ <ServiceAnswer service="battery-replacement" />
 
  <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed">
  Tired of constant low battery anxiety and mid-day shutdowns? Revora installs high-density lithium cells engineered for maximum longevity and factory thermal stability, completed in just 30 minutes.
@@ -251,6 +200,7 @@ function BatteryReplacementPage() {
  </div>
  </div>
  </section>
+ <RelatedServices service="battery-replacement" />
  </main>
 
  <SiteFooter />

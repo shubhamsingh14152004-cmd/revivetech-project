@@ -98,7 +98,9 @@ if (fs.existsSync(sitemapPath)) {
       console.error(`[SEO] Error: Redirected or noindex route in sitemap: ${value}`);
       errors++;
     }
-    if (!source.includes('canonical')) {
+    const usesServiceHead = source.includes(`serviceHead("${slug}")`);
+    const usesBrandHead = slug.endsWith('-repair') && source.includes(`brandRepairHead("${slug.slice(0, -7)}")`);
+    if (!source.includes('canonical') && !usesServiceHead && !usesBrandHead) {
       console.error(`[SEO] Error: Missing canonical declaration for ${value}`);
       errors++;
     }

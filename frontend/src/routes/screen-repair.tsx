@@ -1,3 +1,5 @@
+import { searchServices } from "../content/search-services";
+import { ServiceAnswer, RelatedServices, serviceHead } from "../components/ServiceAnswer";
 import React from"react";
 import { createFileRoute, Link } from"@tanstack/react-router";
 import { SiteHeader } from"../components/SiteHeader";
@@ -45,64 +47,10 @@ const SCREEN_TYPES = [
  },
 ];
 
-const FAQS = [
- {
- question:"What is the difference between glass replacement and screen replacement?",
- answer:
-"A smartphone screen consists of three layers: outer protective glass, capacitive touch digitizer, and the internal OLED/LCD image panel. If your screen turns on clearly with no bleeding or lines, we can de-laminate only the broken glass using OCA lamination, saving you significant money. If the inner panel has ink spots, lines, or touch failure, the full screen assembly must be swapped.",
- },
- {
- question:"Will I lose my phone data during a screen replacement?",
- answer:
-"No! Screen replacements do not touch your motherboard, flash storage, or software. Your photos, contacts, WhatsApp messages, and apps remain unaffected.",
- },
- {
- question:"Do replacement screens come with a warranty?",
- answer:
-"Yes. Every screen installed by Revora comes with a 90-Day Priority Warranty against touch unresponsiveness, ghost touching, color discolouration, and manufacturing defects.",
- },
- {
- question:"Phone ki screen toot gayi hai: Kya sirf glass change ho sakta hai ya poora display badalna padega?",
- answer:
-"Agar display me picture bilkul saaf aa rahi hai aur touch chal raha hai, to OCA lamination ke zariye sirf toota hua outer glass change ho sakta hai jisse aapka 40% tak paisa bachta hai. Agar display me ink spots, black spots ya color lines aa gayi hain, to complete assembly change karni padti hai.",
- },
-];
+const FAQS = searchServices["screen-repair"].faq.map(([question, answer]) => ({ question, answer }));
 
 export const Route = createFileRoute("/screen-repair")({
- head: () => ({
- meta: [
- {
- title:"Mobile Screen Replacement & Repair Near Me — Phone Ki Screen Toot Gayi | Revora",
- },
- {
- name:"description",
- content:
-"Phone ki screen toot gayi? Fast mobile phone screen replacement. OEM OLED & glass repair for iPhone, Samsung, OnePlus & Xiaomi with tested parts. 90-day warranty & free doorstep pickup.",
- },
- {
- property:"og:title",
- content:"Mobile Screen Replacement & Repair Near Me — Phone Ki Screen Toot Gayi | Revora",
- },
- {
- property:"og:description",
- content:
-"Cracked screen? Get OEM-grade screen replacement with 90-day warranty, zero data loss, and free doorstep collection.",
- },
- {
- property:"og:url",
- content: `${SITE_URL}/screen-repair`,
- },
- {
- property:"og:image",
- content: `${SITE_URL}/images/hero-phone.jpg`,
- },
- {
- name:"twitter:card",
- content:"summary_large_image",
- },
- ],
- links: [{ rel:"canonical", href: `${SITE_URL}/screen-repair` }],
- }),
+ head: () => serviceHead("screen-repair"),
  component: ScreenRepairPage,
 });
 
@@ -158,6 +106,7 @@ function ScreenRepairPage() {
  Screen Replacement
  </span>
  </h1>
+ <ServiceAnswer service="screen-repair" />
 
  <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed">
  Don't let a shattered glass or unresponsive touch slow you down. Revora replaces cracked smartphone screens with tested quality displays, backed by our 90-Day Priority Warranty.
@@ -270,6 +219,7 @@ function ScreenRepairPage() {
  </div>
  </div>
  </section>
+ <RelatedServices service="screen-repair" />
  </main>
 
  <SiteFooter />

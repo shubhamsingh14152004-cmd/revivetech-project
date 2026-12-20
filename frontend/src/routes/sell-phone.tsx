@@ -1,3 +1,5 @@
+import { searchServices } from "../content/search-services";
+import { ServiceAnswer, RelatedServices, serviceHead } from "../components/ServiceAnswer";
 import React, { useState } from"react";
 import { createFileRoute, Link } from"@tanstack/react-router";
 import { SiteHeader } from"../components/SiteHeader";
@@ -25,74 +27,10 @@ import {
 } from"lucide-react";
 import heroPhone from"../assets/hero-phone.jpg";
 
-const FAQS = [
- {
- question:"Can I sell a completely dead phone that doesn't turn on?",
- answer:
-"Yes. Revora's phone buyback is only for phones that will not power on. Share the model and your location so we can confirm whether an assessment is available.",
- },
- {
- question:"How and when do I receive payment for my old phone?",
- answer:
-"We confirm any offer and the payment method with you after the phone is assessed. Contact us with the model and location for current availability.",
- },
- {
- question:"Is personal data safely removed from phones sold to Revora?",
- answer:
-"A phone that will not turn on may still contain personal data. Ask us about data handling before arranging an assessment, and do not share passwords or account credentials over chat.",
- },
- {
- question:"Do I need the original box, bill, and charger to sell my phone?",
- answer:
-"Tell us the phone model and your area first. We will explain what is needed if an assessment can be arranged; a box or charger does not change our dead-phone-only buyback policy.",
- },
- {
- question:"How do I ask about selling a dead phone in Mumbai?",
- answer:
-"Send us the phone model and your Mumbai, Navi Mumbai, or Thane area on WhatsApp. We will confirm whether we can assess it and discuss any collection and payment details before you proceed.",
- },
- {
- question:"Do you buy phones with a cracked screen or that still work?",
- answer:
-"No. Buyback is only for phones that will not power on. If a phone has a cracked screen or is old but still turns on, it is not eligible for buyback. You can ask us about repair separately.",
- },
-];
+const FAQS = searchServices["sell-phone"].faq.map(([question, answer]) => ({ question, answer }));
 
 export const Route = createFileRoute("/sell-phone")({
- head: () => ({
- meta: [
- {
- title:"Sell a Dead Phone in Mumbai | Revora Buyback",
- },
- {
- name:"description",
- content:
-"Sell a dead phone that will not power on. Revora serves Mumbai, Navi Mumbai, and Thane; contact us to confirm assessment availability.",
- },
- {
- property:"og:title",
- content:"Sell a Dead Phone in Mumbai | Revora Buyback",
- },
- {
- property:"og:description",
- content:
-"Revora buys phones only when they will not power on. Ask about assessment availability in Mumbai, Navi Mumbai, and Thane.",
- },
- {
- property:"og:url",
- content: `${SITE_URL}/sell-phone`,
- },
- {
- property:"og:image",
- content: `${SITE_URL}/images/hero-phone.jpg`,
- },
- {
- name:"twitter:card",
- content:"summary_large_image",
- },
- ],
- links: [{ rel:"canonical", href: `${SITE_URL}/sell-phone` }],
- }),
+ head: () => serviceHead("sell-phone"),
  component: SellPhonePage,
 });
 
@@ -142,6 +80,7 @@ function SellPhonePage() {
  Request a Buyback Assessment
  </span>
  </h1>
+ <ServiceAnswer service="sell-phone" />
 
  <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed">
  Revora's buyback is only for phones that will not power on. Share your phone model and area to ask whether an assessment is available; we will confirm any offer, collection, and payment details with you first.
@@ -276,6 +215,7 @@ function SellPhonePage() {
  </Link>
  </div>
  </section>
+ <RelatedServices service="sell-phone" />
  </main>
 
  <SiteFooter />

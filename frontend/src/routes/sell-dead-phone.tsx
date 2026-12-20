@@ -1,3 +1,5 @@
+import { searchServices } from "../content/search-services";
+import { ServiceAnswer, RelatedServices, serviceHead } from "../components/ServiceAnswer";
 import React from"react";
 import { createFileRoute, Link } from"@tanstack/react-router";
 import { SiteHeader } from"../components/SiteHeader";
@@ -25,81 +27,10 @@ import {
 } from"lucide-react";
 import heroPhone from"../assets/hero-phone.jpg";
 
-const DEAD_PHONE_FAQS = [
- {
- question:"Can I really sell a dead phone that won't turn on or charge?",
- answer:
-"Yes! Even if your smartphone has zero power, doesn't respond to chargers, or suffered motherboard damage, its physical hardware components (cameras, titanium/aluminum housing, mic arrays, vibration motors, sub-flex boards) retain tangible salvage value. We buy dead phones daily across Mumbai and India.",
- },
- {
- question:"How do you determine the price of a completely dead smartphone?",
- answer:
-"Our valuation engine calculates the salvage potential based on brand, model, and physical integrity. Original OEM cameras, undamaged rear glass, biometric sensors, and housing retain 15% to 40% of standard refurbishment value.",
- },
- {
- question:"Band phone bechna hai: How does doorstep pickup work for dead phones?",
- answer:
-"Apna phone brand aur model select karein, doorstep inspection schedule karein. Humara verified technician aapke ghar aakar physical condition check karega aur spot cash ya instant UPI transfer karega bina kisi delay ke.",
- },
- {
- question:"What happens to my private data if I cannot turn on the phone to format it?",
- answer:
-"Data security is our highest priority. If a device cannot boot into recovery mode, our lab technicians either desolder and electrically wipe the NAND flash chip under NIST 800-88 guidelines or physically shred the storage chip upon request.",
- },
- {
- question:"Should I repair my dead phone or sell it directly?",
- answer:
-"If the motherboard replacement or CPU reballing cost exceeds 50% of the phone's current second-hand market value, selling the dead phone for immediate cash is financially smarter than paying expensive repair bills.",
- },
-];
+const DEAD_PHONE_FAQS = searchServices["sell-dead-phone"].faq.map(([question, answer]) => ({ question, answer }));
 
 export const Route = createFileRoute("/sell-dead-phone")({
- head: () => ({
- meta: [
- {
- title:"Sell Dead Phone Online — Band Phone Becho Online | Revora",
- },
- {
- name:"description",
- content:
-"Sell your dead mobile phone that won't turn on for fair value. Fair salvage price for non-working, short-circuited, or motherboard-damaged smartphones with free doorstep pickup in Mumbai & India.",
- },
- {
- property:"og:title",
- content:"Sell Dead Phone Online — Band Phone Becho Online | Revora",
- },
- {
- property:"og:description",
- content:
-"Sell your dead mobile phone that won't turn on for fair value. Fair salvage value for non-working, short-circuited or liquid damaged smartphones with free doorstep pickup.",
- },
- {
- property:"og:url",
- content: `${SITE_URL}/sell-dead-phone`,
- },
- {
- property:"og:image",
- content: `${SITE_URL}/images/hero-phone.jpg`,
- },
- {
- name:"twitter:card",
- content:"summary_large_image",
- },
- {
- name:"twitter:title",
- content:"Sell Dead Phone for fair value | Revora",
- },
- {
- name:"twitter:description",
- content:"Get fair salvage cash for smartphones that won't turn on. Free doorstep pickup & instant payment.",
- },
- {
- name:"twitter:image",
- content: `${SITE_URL}/images/hero-phone.jpg`,
- },
- ],
- links: [{ rel:"canonical", href: `${SITE_URL}/sell-dead-phone` }],
- }),
+ head: () => serviceHead("sell-dead-phone"),
  component: SellDeadPhonePage,
 });
 
@@ -136,6 +67,7 @@ function SellDeadPhonePage() {
  Band Phone Becho Online
  </span>
  </h1>
+ <ServiceAnswer service="sell-dead-phone" />
  <p className="text-base sm:text-lg text-muted max-w-3xl mx-auto mb-8 leading-relaxed">
  Don't leave dead smartphones sitting in your drawer. Whether your phone suffered water submersion, motherboard short-circuit, or power failure, we get its salvage value with <strong>free doorstep collection and direct payment or UPI payment</strong>.
  </p>
@@ -311,6 +243,7 @@ function SellDeadPhonePage() {
  </div>
  </div>
  </section>
+ <RelatedServices service="sell-dead-phone" />
  </main>
 
  <SiteFooter />

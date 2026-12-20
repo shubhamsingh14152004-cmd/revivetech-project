@@ -1,3 +1,6 @@
+import { ServiceDirectory } from "../components/ServiceDirectory";
+import { searchServices } from "../content/search-services";
+import { ServiceAnswer, RelatedServices, serviceHead } from "../components/ServiceAnswer";
 import React, { useState } from"react";
 import { createFileRoute, Link } from"@tanstack/react-router";
 import { SiteHeader } from"../components/SiteHeader";
@@ -26,69 +29,10 @@ import heroPhone from"../assets/hero-phone.jpg";
 import { NAV_BRANDS } from "../content/nav";
 import { ExperienceHighlights } from "../components/ExperienceHighlights";
 
-const FAQS = [
- {
- question:"How do I ask about mobile phone repair at Revora?",
- answer:
-"Share your phone model, symptoms, and location. We can discuss assessment, pricing, and current service availability before you decide.",
- },
- {
- question:"What warranty do you provide on phone repairs?",
- answer:
-"Repair terms can vary by device and service. Contact us to confirm the terms that apply to your repair before proceeding.",
- },
- {
- question:"Do you use OEM-grade replacement parts?",
- answer:
-"Parts and options vary by device and repair. Contact us with your model and we can discuss available options.",
- },
- {
- question:"Phone repair karwana hai: Kitna time lagta hai aur process kya hai?",
- answer:
-"Aap online booking karein ya +91 8591770877 par call karein. Screen aur battery replacement 30 se 45 minute me ho jata hai. Free doorstep pickup aur delivery provide ki jaati hai.",
- },
- {
- question:"Phone chalu nahi ho raha: Kya dead phone thik ho jayega?",
- answer:
-"Phone ke model aur symptoms ke saath humse contact karein. Assessment ke baad available repair options aur applicable terms discuss kiye ja sakte hain.",
- },
-];
+const FAQS = searchServices["repair"].faq.map(([question, answer]) => ({ question, answer }));
 
 export const Route = createFileRoute("/repair")({
- head: () => ({
- meta: [
- {
- title:"Mobile Phone Repair in Mumbai | Revora",
- },
- {
- name:"description",
- content:
-"Ask Revora about mobile phone repair in Mumbai, Navi Mumbai and Thane. Share your phone model and symptoms to discuss assessment, service options and availability.",
- },
- {
- property:"og:title",
- content:"Mobile Phone Repair in Mumbai | Revora",
- },
- {
- property:"og:description",
- content:
-"Ask about phone repair options in Mumbai, Navi Mumbai and Thane. Share your phone model and symptoms with Revora.",
- },
- { property:"og:url", content: `${SITE_URL}/repair` },
- { property:"og:type", content:"website" },
- { property:"og:image", content: `${SITE_URL}/images/hero-phone.jpg` },
- { name:"twitter:card", content:"summary_large_image" },
- { name:"twitter:title", content:"Doorstep Mobile Phone Repair | Revora" },
- {
- name:"twitter:description",
- content:"OEM screen replacement, battery fixes & motherboard micro-soldering. Free doorstep pickup.",
- },
- { name:"twitter:image", content: `${SITE_URL}/images/hero-phone.jpg` },
- ],
- links: [
- { rel:"canonical", href: `${SITE_URL}/repair` },
- ],
- }),
+ head: () => serviceHead("repair"),
  component: RepairPage,
 });
 
@@ -137,6 +81,7 @@ function RepairPage() {
  <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-ink leading-tight">
  Mobile Phone Repair <span className="text-brand">in Mumbai</span>
  </h1>
+ <ServiceAnswer service="repair" />
 
  <p className="mt-4 text-sm sm:text-base text-muted max-w-2xl mx-auto leading-relaxed">
  Cracked screen, battery, charging, or other phone issue? Share your device model and symptoms to discuss repair options, pricing, and current availability.
@@ -281,6 +226,8 @@ function RepairPage() {
  ))}
  </div>
  </section>
+ <RelatedServices service="repair" />
+ <ServiceDirectory kind="brands" />
  </main>
 
  <SiteFooter />

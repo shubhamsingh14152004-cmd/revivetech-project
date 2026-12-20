@@ -37,6 +37,16 @@ export function initGA(): void {
  page_path: window.location.pathname,
  send_page_view: true,
  });
+
+ // Record the referring service only. Do not send the full referrer URL.
+ try {
+   const host = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : "";
+   const sources = ["chatgpt.com", "chat.openai.com", "perplexity.ai", "gemini.google.com", "copilot.microsoft.com", "claude.ai", "you.com"];
+   const source = sources.find((domain) => host === domain || host.endsWith(`.${domain}`));
+   if (source) trackEvent("ai_referral", { source });
+ } catch {
+   // An unavailable referrer must not interrupt analytics initialization.
+ }
 }
 
 /**
@@ -52,7 +62,8 @@ export function trackEvent(
  |"phone_call_click"
  |"contact_form_submit"
  |"navigation_click"
- |"triage_started",
+ |"triage_started"
+ |"ai_referral",
  params: Record<string, any> = {}
 ): void {
  if (typeof window ==="undefined") return;

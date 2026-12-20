@@ -1,3 +1,6 @@
+import { ServiceDirectory } from "../components/ServiceDirectory";
+import { searchServices } from "../content/search-services";
+import { ServiceAnswer, RelatedServices, serviceHead } from "../components/ServiceAnswer";
 import React, { useState } from"react";
 import { createFileRoute, Link } from"@tanstack/react-router";
 import { SiteHeader } from"../components/SiteHeader";
@@ -42,64 +45,10 @@ const MUMBAI_LOCALITIES = [
 "South Mumbai (Colaba, Nariman Point, Marine Lines)",
 ];
 
-const FAQS = [
- {
- question:"Do you offer fast mobile phone repair across all areas of Mumbai?",
- answer:
-"Yes! Our doorstep technicians cover Western Suburbs (Bandra to Borivali), Central Suburbs (Dadar to Mulund & Thane), Harbour Line, South Mumbai, and Navi Mumbai with fast fast technician dispatch.",
- },
- {
- question:"How fast can a technician reach my location in Mumbai?",
- answer:
-"For express repair bookings, a technician arrives within 45 to 90 minutes of booking confirmation, carrying genuine OEM replacement displays and diagnostic tools.",
- },
- {
- question:"Can I sell a phone that will not power on in Mumbai?",
- answer:
-"Revora buys phones only when they will not power on. Contact us with your model and Mumbai area to ask whether an assessment is available.",
- },
- {
- question:"Is there any extra pickup charge for Thane or Navi Mumbai?",
- answer:
-"No! Doorstep service is completely free across Mumbai, Navi Mumbai, and Thane. No hidden travel or inspection fees are charged.",
- },
-];
+const FAQS = searchServices["mobile-repair-mumbai"].faq.map(([question, answer]) => ({ question, answer }));
 
 export const Route = createFileRoute("/mobile-repair-mumbai")({
- head: () => ({
- meta: [
- {
- title:"Mobile Phone Repair in Mumbai — Professional Doorstep Service | Revora",
- },
- {
- name:"description",
- content:
-"Fast mobile phone repair in Mumbai. Fast screen replacement, battery repair & dead phone fix at your home or office. Free doorstep visit in Andheri, Bandra, Borivali, Thane & Navi Mumbai.",
- },
- {
- property:"og:title",
- content:"Mobile Phone Repair in Mumbai — Professional Doorstep Service | Revora",
- },
- {
- property:"og:description",
- content:
-"Fast mobile phone repairs & instant old phone buyback in Mumbai. Free doorstep visit, doorstep repair & 90-day warranty.",
- },
- {
- property:"og:url",
- content: `${SITE_URL}/mobile-repair-mumbai`,
- },
- {
- property:"og:image",
- content: `${SITE_URL}/images/hero-phone.jpg`,
- },
- {
- name:"twitter:card",
- content:"summary_large_image",
- },
- ],
- links: [{ rel:"canonical", href: `${SITE_URL}/mobile-repair-mumbai` }],
- }),
+ head: () => serviceHead("mobile-repair-mumbai"),
  component: MobileRepairMumbaiPage,
 });
 
@@ -168,6 +117,7 @@ function MobileRepairMumbaiPage() {
  <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-ink leading-tight">
  Mobile Phone Repair <span className="text-brand">In Mumbai</span>
  </h1>
+ <ServiceAnswer service="mobile-repair-mumbai" />
 
  <p className="text-base sm:text-lg text-muted leading-relaxed max-w-2xl mx-auto">
  Book professional, fast mobile phone repair services in Mumbai. We provide certified certified screen replacement, battery fix, and dead motherboard repairs right at your doorstep with zero visiting fee.
@@ -317,6 +267,8 @@ function MobileRepairMumbaiPage() {
  ))}
  </div>
  </section>
+ <RelatedServices service="mobile-repair-mumbai" />
+ <ServiceDirectory kind="areas" />
  </main>
 
  <SiteFooter />

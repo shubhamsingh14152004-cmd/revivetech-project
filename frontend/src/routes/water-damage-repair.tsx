@@ -1,3 +1,5 @@
+import { searchServices } from "../content/search-services";
+import { ServiceAnswer, RelatedServices, serviceHead } from "../components/ServiceAnswer";
 import React from"react";
 import { createFileRoute, Link } from"@tanstack/react-router";
 import { SiteHeader } from"../components/SiteHeader";
@@ -43,64 +45,10 @@ const WATER_STEPS = [
  },
 ];
 
-const FAQS = [
- {
- question:"Does putting a wet phone in rice actually work?",
- answer:
-"NO! The 'rice trick' is an urban myth that damages phones further. Rice does not draw moisture out of sealed internal enclosures. Instead, raw starch powder enters speaker grilles and charging ports, creating sticky cement that accelerates copper trace corrosion. Power off your phone immediately and bring it to a professional repair lab.",
- },
- {
- question:"Can data be recovered from a water-damaged phone that won't turn on?",
- answer:
-"Yes! In over 85% of liquid damage cases, flash memory NAND chips survive intact. Even if the screen or entire phone is beyond economical repair, we can revive the CPU/NAND rail to extract your photos, contacts, and personal data.",
- },
- {
- question:"What should I do right after dropping my phone in water?",
- answer:
-"1) Turn the device OFF immediately. 2) Do NOT plug it into a charger. 3) Do NOT shake the phone or blow hot air with a hairdryer (which forces water deeper into display layers). 4) Book an express emergency lab slot with Revora.",
- },
- {
- question:"Phone pani me gir gaya: Kya karna chahiye aur kya phone thik ho sakta hai?",
- answer:
-"Agar phone pani me gir gaya ho: 1) Phone ko turant switch off karein. 2) Charger me bilkul mat lagayein. 3) Chawal (rice) me mat daalein kyunki rice se corrosion badhti hai. 4) Revora me ultrasonic chemical bath ke liye book karein. 85%+ pani me gire phones bilkul thik ho jaate hain.",
- },
-];
+const FAQS = searchServices["water-damage-repair"].faq.map(([question, answer]) => ({ question, answer }));
 
 export const Route = createFileRoute("/water-damage-repair")({
- head: () => ({
- meta: [
- {
- title:"Phone Water Damage Repair Near Me — Phone Pani Me Gir Gaya | Revora",
- },
- {
- name:"description",
- content:
-"Phone pani me gir gaya? Emergency phone water damage repair. Ultrasonic circuit cleaning, motherboard micro-soldering & data recovery. 90-day warranty & free doorstep pickup.",
- },
- {
- property:"og:title",
- content:"Phone Water Damage Repair Near Me — Phone Pani Me Gir Gaya | Revora",
- },
- {
- property:"og:description",
- content:
-"Dropped phone in water? Ultrasonic bath cleaning, board short clearing, and 85%+ data recovery success rate.",
- },
- {
- property:"og:url",
- content: `${SITE_URL}/water-damage-repair`,
- },
- {
- property:"og:image",
- content: `${SITE_URL}/images/hero-phone.jpg`,
- },
- {
- name:"twitter:card",
- content:"summary_large_image",
- },
- ],
- links: [{ rel:"canonical", href: `${SITE_URL}/water-damage-repair` }],
- }),
+ head: () => serviceHead("water-damage-repair"),
  component: WaterDamageRepairPage,
 });
 
@@ -156,6 +104,7 @@ function WaterDamageRepairPage() {
  Water Damage Repair
  </span>
  </h1>
+ <ServiceAnswer service="water-damage-repair" />
 
  <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed">
  Dropped your phone in water, pool, or coffee? Act quickly before galvanic oxidation destroys delicate logic board copper traces. Our lab combines ultrasonic chemical baths, thermal imaging, and micro-soldering to resurrect drowned devices.
@@ -264,6 +213,7 @@ function WaterDamageRepairPage() {
  </div>
  </div>
  </section>
+ <RelatedServices service="water-damage-repair" />
  </main>
 
  <SiteFooter />

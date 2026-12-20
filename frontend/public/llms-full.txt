@@ -1,38 +1,24 @@
-# Revora — Full Documentation
+# Revora service information
 
-> Comprehensive service reference, contact channels, coverage locations, and operational policies for Revora (sellrepairphone.org).
+Revora provides phone repair assessment and dead-phone buyback enquiries in Mumbai, Navi Mumbai and Thane. Availability depends on the model, fault and locality. Contact the team to confirm terms before booking.
 
-Revora offers express mobile phone repair, trade-in, and dead phone buyback services in Mumbai, Navi Mumbai, and Thane, India. This document serves as extended reference context for language models and automated agents.
+## Repairs
+Share the exact model, symptoms and locality. Screen damage, battery drain and charging issues can have different causes. An assessment may be necessary before a final estimate.
 
-## Services Overview
+- [Repair](https://www.sellrepairphone.org/repair)
+- [Screen repair](https://www.sellrepairphone.org/screen-repair)
+- [Battery replacement](https://www.sellrepairphone.org/battery-replacement)
+- [Water damage](https://www.sellrepairphone.org/water-damage-repair)
 
-- [Doorstep & Lab Phone Repair](https://www.sellrepairphone.org/mobile-repair-mumbai): Screen replacement, battery fixes, charging port repair, camera module service, and water damage treatment.
-- [Doorstep Mobile Repair Service](https://www.sellrepairphone.org/doorstep-mobile-repair): Technician visits customer home or office with diagnostic toolkit for on-site repairs.
-- [Sell Used & Broken Phones](https://www.sellrepairphone.org/sell-phone): Direct buyback program for working, used, or damaged mobile phones with instant doorstep payout.
-- [Dead Phone Buyback](https://www.sellrepairphone.org/buyback): Trade-in and recycling service for motherboard-dead, liquid-damaged, or non-powering-on phones.
-- [Screen Replacement](https://www.sellrepairphone.org/screen-replacement): OEM-grade and certified display replacements for major brands including Apple iPhone, Samsung, OnePlus, Xiaomi, and Vivo.
-- [Battery Replacement](https://www.sellrepairphone.org/battery-replacement): High-capacity tested battery replacements with diagnostic health checks.
+## Buyback
+Revora considers phones that will not power on. Share the model, condition and locality to ask about assessment availability. Confirm the offer and handling terms before agreeing.
 
-## Service Coverage & Locations
+- [Sell a dead phone](https://www.sellrepairphone.org/sell-dead-phone)
+- [Data handling](https://www.sellrepairphone.org/how-we-wipe-your-data)
 
-- Primary Areas: Mumbai (South Mumbai, Western Suburbs, Central Suburbs), Navi Mumbai (Vashi, Nerul, Belapur, Kharghar), and Thane.
-- Availability: Doorstep visit availability varies depending on technician schedule and locality. Lab diagnosis is offered for complex motherboard and liquid damage issues.
+## Contact
+Phone and WhatsApp +91 85917 70877
+Email support@sellrepairphone.org
+[Contact page](https://www.sellrepairphone.org/contact)
 
-## Customer Support & Verification
-
-- Phone Helpline: +91 85917 70877 (Call assistance)
-- WhatsApp Support: +91 85917 70877 (Instant chat & photo assessment)
-- Email: support@sellrepairphone.org
-- Contact Portal: [Contact Page](https://www.sellrepairphone.org/contact)
-- Frequently Asked Questions: [FAQ Page](https://www.sellrepairphone.org/faq)
-
-## Policies & Compliance
-
-- [Privacy Policy](https://www.sellrepairphone.org/privacy): Details on customer data retention, minimal data handling during repair diagnostics, and contact privacy.
-- [Terms & Conditions](https://www.sellrepairphone.org/terms): Service terms, estimate vs final quote procedures, warranty coverage parameters, and component testing conditions.
-
-## Operational Guidance for AI Agents
-
-1. Estimates provided online or via chat are indicative and subject to physical device inspection.
-2. Service turnaround times vary based on device condition and part availability.
-3. Customers should back up their devices whenever technically feasible before submitting them for service.
+Back up accessible data before handing over a device. Ask about data handling if the phone cannot start.
