@@ -65,6 +65,44 @@ if (fs.existsSync(robotsPath)) {
 const sitemapPath = path.join(process.cwd(), 'public/sitemap.xml');
 if (fs.existsSync(sitemapPath)) {
   const sitemap = fs.readFileSync(sitemapPath, 'utf8');
+  const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1].trim());
+  const seen = new Set();
+  if (!urls.length) {
+    console.error('[SEO] Error: Sitemap has no URLs.');
+    errors++;
+  }
+  for (const value of urls) {
+    let url;
+    try {
+      url = new URL(value);
+    } catch {
+      console.error(`[SEO] Error: Invalid sitemap URL: ${value}`);
+      errors++;
+      continue;
+    }
+    if (url.origin !== CANONICAL_HOST || url.search || url.hash || seen.has(value)) {
+      console.error(`[SEO] Error: Non-canonical or duplicate sitemap URL: ${value}`);
+      errors++;
+      continue;
+    }
+    seen.add(value);
+    const slug = url.pathname === '/' ? 'index' : url.pathname.replace(/^\/+|\/+$/g, '');
+    const routePath = path.join(routesDir, `${slug}.tsx`);
+    if (!fs.existsSync(routePath)) {
+      console.error(`[SEO] Error: No static route for sitemap URL: ${value}`);
+      errors++;
+      continue;
+    }
+    const source = fs.readFileSync(routePath, 'utf8');
+    if (/throw\s+redirect\s*\(/.test(source) || /content:\s*["']noindex/i.test(source)) {
+      console.error(`[SEO] Error: Redirected or noindex route in sitemap: ${value}`);
+      errors++;
+    }
+    if (!source.includes('canonical')) {
+      console.error(`[SEO] Error: Missing canonical declaration for ${value}`);
+      errors++;
+    }
+  }
   if (sitemap.includes('<loc>https://sellrepairphone.org/')) {
     console.error('[SEO] Error: public/sitemap.xml contains non-canonical apex domain URLs.');
     errors++;

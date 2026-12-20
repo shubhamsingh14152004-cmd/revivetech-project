@@ -1,3 +1,4 @@
+import { ServiceGuide } from "../components/ServiceGuide";
 import React, { useState } from"react";
 import { createFileRoute, Link } from"@tanstack/react-router";
 import heroPhone from"../assets/hero-phone.jpg";
@@ -603,6 +604,7 @@ function Index() {
  </div>
  </div>
  </section>
+ <ServiceGuide />
  </main>
 
  {/* Site Comprehensive SEO Footer */}
