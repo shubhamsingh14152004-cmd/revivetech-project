@@ -51,7 +51,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Doorstep mobile repair and dead phone buyback in Mumbai, Navi Mumbai, and Thane. Screen replacement, battery swaps, fair evaluations, and instant UPI transfers.",
+          "Doorstep mobile repair and dead phone buyback in Mumbai, Navi Mumbai, and Thane. Ask about screen replacement, battery repair and dead-phone assessments.",
       },
       {
         property: "og:title",
@@ -60,7 +60,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Doorstep mobile repair and dead phone buyback in Mumbai, Navi Mumbai, and Thane. Screen replacement, battery swaps, fair evaluations, and instant UPI transfers.",
+          "Doorstep mobile repair and dead phone buyback in Mumbai, Navi Mumbai, and Thane. Ask about screen replacement, battery repair and dead-phone assessments.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.sellrepairphone.org/" },
@@ -73,7 +73,7 @@ export const Route = createFileRoute("/")({
       {
         name: "twitter:description",
         content:
-          "Doorstep mobile repair and dead phone buyback in Mumbai, Navi Mumbai, and Thane. Screen replacement, battery swaps, fair evaluations, and instant UPI transfers.",
+          "Doorstep mobile repair and dead phone buyback in Mumbai, Navi Mumbai, and Thane. Ask about screen replacement, battery repair and dead-phone assessments.",
       },
       { name: "twitter:image", content: "https://www.sellrepairphone.org/images/revora-logo-horizontal.png" },
     ],
@@ -87,11 +87,7 @@ export const Route = createFileRoute("/")({
 
 function Index() {
  const [activeTab, setActiveTab] = useState<"sell" |"repair" |"triage">("sell");
- const [isVideoMounted, setIsVideoMounted] = useState(false);
 
- React.useEffect(() => {
-   setIsVideoMounted(true);
- }, []);
 
  // Custom Quote Form state
  const [quoteName, setQuoteName] = useState("");
@@ -271,32 +267,9 @@ function Index() {
  <div className="relative rounded-3xl bg-white p-2.5 sm:p-3 border border-line shadow-lg overflow-hidden">
  <div className="relative w-full overflow-hidden rounded-2xl border border-line bg-brand-ink/5">
  <div className="relative w-full overflow-hidden rounded-2xl aspect-[4/3] sm:aspect-square lg:aspect-[4/3]">
- {isVideoMounted ? (
- <video
- src="/videos/revora-animation.mp4"
- poster={heroPhone}
- autoPlay
- muted
- loop
- playsInline
- preload="none"
- aria-label="Animation showing the phone repair process"
- tabIndex={-1}
- className="w-full h-full object-cover scale-[1.09] -translate-x-[2%] -translate-y-[2%] rounded-2xl block mx-auto"
- >
- Your browser does not support the video tag.
- </video>
- ) : (
- <img
- src={heroPhone}
- alt="Revora phone repair process animation poster"
- width={623}
- height={779}
- fetchPriority="high"
- decoding="async"
- className="w-full h-full object-cover scale-[1.09] -translate-x-[2%] -translate-y-[2%] rounded-2xl block mx-auto"
- />
- )}
+ <Link to="/doorstep-phone-service-video" aria-label="Watch the doorstep phone handoff animation" className="block h-full w-full focus-ring">
+ <img src={heroPhone} alt="Revora doorstep phone service illustration" width={623} height={779} fetchPriority="high" decoding="async" className="w-full h-full object-cover rounded-2xl block mx-auto" />
+ </Link>
  </div>
   <Link
     to="/doorstep-phone-service-video"

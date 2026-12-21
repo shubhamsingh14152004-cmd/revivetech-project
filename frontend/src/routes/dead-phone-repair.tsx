@@ -26,31 +26,16 @@ import {
 import heroPhone from"../assets/hero-phone.jpg";
 
 const FAQS = [
- {
- question:"Phone chalu nahi ho raha? Can a completely dead phone be repaired?",
- answer:
-"Yes, absolutely! Over 80% of dead phones that do not turn on (phone chalu nahi ho raha) can be revived. Common root causes include dead battery cells, shorted VDD capacitors, failed Power Management ICs (PMIC), or dry solder joints under the CPU. Our lab technicians trace micro-current shorts under thermal imaging to repair the motherboard without requiring a costly board swap.",
- },
- {
- question:"Band phone thik karne me kitna kharcha aur time lagta hai?",
- answer:
-"Diagnosis takes 2 to 4 hours on our precision lab bench. Minor shorts (charging IC, power flex, or capacitor shorts) are repaired on the same day. Complex CPU or dual-layer motherboard reballing takes 24 to 48 hours. You receive a transparent quote before any repair begins.",
- },
- {
- question:"Will my data (photos, contacts, chats) be safe during dead phone motherboard repair?",
- answer:
-"Yes! Our first priority during dead phone repair is data preservation. Unlike official service centers that simply wipe or replace motherboards, Revora works directly on component-level traces so your NAND flash storage remains intact with all your photos, WhatsApp chats, and personal data.",
- },
- {
- question:"What if my dead phone cannot be repaired?",
- answer:
-"If a device is declared non-repairable due to severe PCB fractures or cracked silicon dies, you don't pay high repair fees. Furthermore, you can instantly sell your dead phone for cash via our Dead Phone Buyback program.",
- },
- {
- question:"Do you offer free doorstep pickup for dead phone repair?",
- answer:
-"Yes. We provide complimentary insured doorstep pickup across major metropolitan areas and pan-India courier service. Your device is sealed in an anti-static security pouch with real-time digital tracking.",
- },
+ { question: "Phone chalu nahi ho raha? Can a completely dead phone be repaired?",
+   answer: "A phone that will not turn on can have several causes, including a battery, charging, display or board fault. Share the symptoms so we can discuss an assessment. Repair feasibility depends on the device and fault." },
+ { question: "Band phone thik karne me kitna kharcha aur time lagta hai?",
+   answer: "Cost and time depend on the model, diagnosis and parts needed. Ask for an estimate and applicable terms before approving a repair." },
+ { question: "Will my data be safe during dead phone repair?",
+   answer: "Data preservation cannot be guaranteed. If possible, back up your device before service and discuss data handling with the technician." },
+ { question: "What if my dead phone cannot be repaired?",
+   answer: "If the phone will not power on and repair is not suitable, you can ask about dead-phone buyback. Confirm the assessment and offer before handing it over." },
+ { question: "Can I request doorstep pickup?",
+   answer: "Contact Revora with your locality to confirm current pickup availability, any charges and the handling process." },
 ];
 
 export const Route = createFileRoute("/dead-phone-repair")({
@@ -62,7 +47,7 @@ export const Route = createFileRoute("/dead-phone-repair")({
  {
  name:"description",
  content:
-"Phone chalu nahi ho raha? Expert dead phone repair service. Motherboard micro-soldering, power IC repair & data recovery for iPhone, Samsung & Android. 90-day warranty & free doorstep pickup.",
+"Phone chalu nahi ho raha? Ask Revora about assessment for phones that will not turn on, including battery, charging and motherboard faults in Mumbai.",
  },
  {
  property:"og:title",
@@ -71,7 +56,7 @@ export const Route = createFileRoute("/dead-phone-repair")({
  {
  property:"og:description",
  content:
-"Phone not turning on? Specialised lab motherboard micro-soldering and power IC repair with 90-day warranty and free doorstep collection.",
+"Phone not turning on? Ask about diagnosis, repair options and service availability for your model in Mumbai.",
  },
  {
  property:"og:url",
@@ -134,7 +119,7 @@ function DeadPhoneRepairPage() {
  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-tint border border-brand/30 text-brand-ink text-xs font-semibold mb-6">
  <Microscope className="w-3.5 h-3.5 text-brand" />
- Thermal Short Detection • 80%+ Repair Rate • Zero Data Loss Priority
+ Dead phone diagnosis • Repair options
  </div>
 
  <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-ink tracking-tight leading-tight">
@@ -145,7 +130,7 @@ function DeadPhoneRepairPage() {
  </h1>
 
  <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed">
- Phone chalu nahi ho raha? Whether your phone suddenly died, stopped charging, or got stuck on a black screen after an update or drop, Revora diagnoses and repairs motherboard shorts at component level with a 90-day warranty.
+ Phone chalu nahi ho raha? If your phone stopped turning on or shows a black screen, share its model and symptoms. We can discuss diagnosis, repair options and applicable terms.
  </p>
 
  <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
@@ -172,11 +157,11 @@ function DeadPhoneRepairPage() {
  </div>
  <div className="flex items-center gap-2">
  <ShieldCheck className="w-4 h-4 text-brand" />
- <span>90-Day Priority Warranty</span>
+ <span>Confirm Repair Terms</span>
  </div>
  <div className="flex items-center gap-2">
  <CheckCircle2 className="w-4 h-4 text-brand" />
- <span>Free Doorstep Collection</span>
+ <span>Ask About Pickup</span>
  </div>
  </div>
  </div>
@@ -189,7 +174,7 @@ function DeadPhoneRepairPage() {
  Why Phones Stop Turning On (Phone Band Kyu Hota Hai?)
  </h2>
  <p className="text-slate-500 text-sm mt-2">
- Most dead phones do not need complete motherboard replacements. We isolate the single damaged micro-chip or capacitor.
+ A failed battery, display, charging circuit or motherboard can cause similar symptoms. An assessment helps determine which repair options are appropriate.
  </p>
  </div>
 
@@ -200,7 +185,7 @@ function DeadPhoneRepairPage() {
  </div>
  <h3 className="text-lg font-bold text-ink mb-2">Power Rail Short Circuit (VCC_MAIN)</h3>
  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
- When a micro-capacitor breaks down, it pulls the entire main power line to ground. The phone refuses to boot to protect the CPU. We find and replace the shorted element using thermal imaging.
+ A short on a power rail can prevent a phone from starting. A technician can assess the board and explain the available options.
  </p>
  </div>
 
@@ -210,7 +195,7 @@ function DeadPhoneRepairPage() {
  </div>
  <h3 className="text-lg font-bold text-ink mb-2">Power Management IC (PMIC) Failure</h3>
  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
- Using uncertified high-voltage fast chargers or car adapters can blow the PMIC chip. We micro-solder a brand-new factory PMIC chip onto the PCB.
+ Power management faults can affect startup and charging. Diagnosis is needed to identify the cause.
  </p>
  </div>
 
@@ -220,7 +205,7 @@ function DeadPhoneRepairPage() {
  </div>
  <h3 className="text-lg font-bold text-ink mb-2">CPU / RAM Dry Solder (BGA Reballing)</h3>
  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
- Excessive gaming heat or drops cause microscopic solder balls under the Snapdragon or Apple Silicon chip to crack. We desolder, re-ball, and reseat the chip.
+ Board damage can affect connections between components. The appropriate repair depends on the diagnosis.
  </p>
  </div>
  </div>
@@ -233,7 +218,7 @@ function DeadPhoneRepairPage() {
  Book Your Dead Phone Repair
  </h2>
  <p className="text-slate-500 text-sm mt-2">
- Free doorstep pickup across your locality. Complete 10-point diagnostic check before repair.
+ Share your model and symptoms to confirm assessment options and pickup availability in your locality.
  </p>
  </div>
 
@@ -271,7 +256,7 @@ function DeadPhoneRepairPage() {
  <div className="mt-12 text-center p-6 rounded-2xl bg-white border border-line shadow-xs">
  <h3 className="text-lg font-bold text-ink">Prefer to sell your dead phone for cash instead?</h3>
  <p className="text-xs sm:text-sm text-slate-600 mt-1 mb-4">
- Get instant UPI cash for dead, broken, or water-damaged phones with zero pickup fees.
+ Ask about buyback for a phone that will not power on. Assessment and offer depend on the device and location.
  </p>
  <Link
  to="/dead-phone-buyback"

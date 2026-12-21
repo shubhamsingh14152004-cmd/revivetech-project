@@ -26,31 +26,11 @@ import {
 import heroPhone from"../assets/hero-phone.jpg";
 
 const FAQS = [
- {
- question:"Dead phone becho: Can I really get cash for a phone that won't turn on at all?",
- answer:
-"Revora considers buyback only for phones that will not power on. Contact us with the model and location to confirm whether an assessment is available and discuss any offer.",
- },
- {
- question:"Kharab phone kaise beche: How does doorstep dead phone selling work?",
- answer:
-"Share your phone model and location with Revora. We will confirm whether an assessment is available and explain any offer and collection details before you decide.",
- },
- {
- question:"What about my personal photos and data inside the dead phone?",
- answer:
-"For dead phones where the storage chips cannot boot, our recycling process physically decommissions the NAND flash memory chip according to NIST 800-88 guidelines to safeguard personal data.",
- },
- {
- question:"Do you buy water-damaged or smashed phones?",
- answer:
-"Only if the phone will not power on. A water-damaged or smashed phone that still turns on is not eligible for buyback.",
- },
- {
- question:"Do I need the original invoice, box, or charger to sell a dead phone?",
- answer:
-"No bill or box is strictly needed to sell a dead phone. However, you must provide a valid government photo ID (Aadhaar or Driving License) during doorstep verification for anti-theft compliance.",
- },
+ { question: "Can I sell a phone that will not turn on?", answer: "Share the model, symptoms and location to ask about assessment. A final offer depends on the device and inspection." },
+ { question: "Do you buy cracked or water-damaged phones?", answer: "Only phones that will not power on are eligible for buyback. A damaged phone that still starts is not eligible." },
+ { question: "What about personal data?", answer: "Back up and remove accounts if the phone becomes accessible. If it cannot start, discuss data handling before handover." },
+ { question: "How do I arrange an assessment?", answer: "Contact Revora with your model and locality to confirm availability, collection terms and any offer." },
+ { question: "Do I need the box or invoice?", answer: "Ask the team what ownership documentation is needed for your device before arranging an assessment." },
 ];
 
 export const Route = createFileRoute("/dead-phone-buyback")({
@@ -133,7 +113,7 @@ function DeadPhoneBuybackPage() {
  <section className="relative py-10 text-center max-w-3xl mx-auto mb-10">
  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-tint border border-brand/30 text-brand-ink text-xs font-semibold mb-6">
  <Coins className="w-3.5 h-3.5 text-brand" />
- UPI payment for Dead & Broken Mobiles • Free Doorstep Collection
+ Buyback for phones that will not power on
  </div>
 
  <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-ink tracking-tight leading-tight">
@@ -144,21 +124,21 @@ function DeadPhoneBuybackPage() {
  </h1>
 
  <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed">
- Recycle non-repairable dead smartphones for component salvage value. Revora provides NIST 800-88 certified hardware sanitization, free doorstep collection, and eco-certified e-waste recovery across India.
+ Contact Revora to discuss assessment, collection availability and the final offer for your dead phone.
  </p>
 
  <div className="mt-6 flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm text-slate-600">
  <div className="flex items-center gap-2">
  <CheckCircle2 className="w-4 h-4 text-brand" />
- <span>Instant Bank / UPI Transfer</span>
+ <span>Confirm Payment Terms</span>
  </div>
  <div className="flex items-center gap-2">
  <Truck className="w-4 h-4 text-brand" />
- <span>Zero Pickup Charges</span>
+ <span>Ask About Collection</span>
  </div>
  <div className="flex items-center gap-2">
  <Lock className="w-4 h-4 text-brand" />
- <span>Certified Data Shredding</span>
+ <span>Discuss Data Handling</span>
  </div>
  </div>
  </section>
@@ -167,10 +147,10 @@ function DeadPhoneBuybackPage() {
  <section className="py-8 mb-14">
  <div className="mb-8 text-center">
  <h2 className="text-2xl sm:text-3xl font-bold text-ink">
- Instant Dead Phone Price Calculator
+ Dead Phone Buyback Enquiry
  </h2>
  <p className="text-slate-500 text-sm mt-2 max-w-xl mx-auto">
- Select your brand and model below. Select 'Dead / Non-Functional' condition to lock in your payment.
+ Select your brand and model to share your dead-phone enquiry. Any offer depends on assessment.
  </p>
  </div>
 
@@ -184,7 +164,7 @@ function DeadPhoneBuybackPage() {
  What Can You Sell? (Kaisa Phone Bikega?)
  </h2>
  <p className="text-slate-500 text-sm mt-2">
- We accept smartphones in every conceivable condition across iPhone, Samsung, OnePlus, Xiaomi, Vivo, Oppo, Realme, and Pixel.
+ Buyback is limited to phones that will not power on, regardless of brand. Contact us to confirm eligibility.
  </p>
  </div>
 
@@ -206,14 +186,14 @@ function DeadPhoneBuybackPage() {
  <div className="bg-background p-6 rounded-2xl border border-line">
  <h3 className="text-base font-bold text-ink mb-2">Smashed & Bent Chassis</h3>
  <p className="text-xs text-slate-600 leading-relaxed">
- Crushed in accidents, bent frames, or detached back panels. We accept heavily damaged phones without fuss.
+ Crushed or bent phones can be assessed only if they will not power on. A damaged phone is eligible for assessment only if it will not power on.
  </p>
  </div>
 
  <div className="bg-background p-6 rounded-2xl border border-line">
  <h3 className="text-base font-bold text-ink mb-2">Old Obsolete Devices</h3>
  <p className="text-xs text-slate-600 leading-relaxed">
- 5 to 8 year old phones lying forgotten in drawers. Turn them into cash instead of letting them turn into toxic e-waste.
+ An older phone must also fail to power on to qualify for a buyback assessment.
  </p>
  </div>
  </div>

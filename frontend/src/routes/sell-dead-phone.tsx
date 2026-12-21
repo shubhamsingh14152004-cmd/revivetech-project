@@ -38,7 +38,7 @@ function SellDeadPhonePage() {
  const serviceSchema = getServiceSchema({
  name:"Sell Dead Mobile Phone & Component Buyback",
  description:
-"Instant valuation and cash payment service for completely dead, shorted, or water-damaged smartphones that do not power on. Doorstep pickup in Mumbai and all-India coverage.",
+"Dead-phone buyback enquiries in Mumbai, Navi Mumbai and Thane. Confirm assessment availability, collection and offer terms with Revora.",
  category:"https://schema.org/RecycleAction",
  url: `${SITE_URL}/sell-dead-phone`,
  });
@@ -69,7 +69,7 @@ function SellDeadPhonePage() {
  </h1>
  <ServiceAnswer service="sell-dead-phone" />
  <p className="text-base sm:text-lg text-muted max-w-3xl mx-auto mb-8 leading-relaxed">
- Don't leave dead smartphones sitting in your drawer. Whether your phone suffered water submersion, motherboard short-circuit, or power failure, we get its salvage value with <strong>free doorstep collection and direct payment or UPI payment</strong>.
+ If your phone will not power on, share its model, symptoms and location. Ask about assessment availability and review any offer and collection terms before deciding.
  </p>
 
  <div className="flex flex-wrap justify-center gap-4 text-xs sm:text-sm text-slate-600 mb-10">
@@ -80,10 +80,10 @@ function SellDeadPhonePage() {
  <CheckCircle2 className="w-4 h-4 text-brand" /> Motherboard & IC dead
  </span>
  <span className="flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-xl border border-line shadow-xs">
- <CheckCircle2 className="w-4 h-4 text-brand" /> Certified lab data wipe
+ <CheckCircle2 className="w-4 h-4 text-brand" /> Discuss data handling
  </span>
  <span className="flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-xl border border-line shadow-xs">
- <CheckCircle2 className="w-4 h-4 text-brand" /> Spot cash & UPI in Mumbai
+ <CheckCircle2 className="w-4 h-4 text-brand" /> Confirm offer and payment
  </span>
  </div>
  </section>
@@ -159,13 +159,13 @@ function SellDeadPhonePage() {
  <div className="p-6 rounded-2xl bg-background border border-line">
  <div className="text-2xl font-black text-brand mb-2">01</div>
  <h3 className="text-base font-bold text-ink mb-1">Check Quote</h3>
- <p className="text-xs text-slate-600">Select model and tick 'Phone Won't Turn On' for instant fair valuation.</p>
+ <p className="text-xs text-slate-600">Select your model and share the symptoms of your non-starting phone.</p>
  </div>
 
  <div className="p-6 rounded-2xl bg-background border border-line">
  <div className="text-2xl font-black text-brand mb-2">02</div>
  <h3 className="text-base font-bold text-ink mb-1">Book Pickup</h3>
- <p className="text-xs text-slate-600">Pick a convenient doorstep time slot anywhere in Mumbai or surrounding regions.</p>
+ <p className="text-xs text-slate-600">Ask whether collection is available in your locality and confirm any charges.</p>
  </div>
 
  <div className="p-6 rounded-2xl bg-background border border-line">
@@ -177,7 +177,7 @@ function SellDeadPhonePage() {
  <div className="p-6 rounded-2xl bg-background border border-line">
  <div className="text-2xl font-black text-brand mb-2">04</div>
  <h3 className="text-base font-bold text-ink mb-1">direct payment / UPI</h3>
- <p className="text-xs text-slate-600">Payment credited to your Google Pay, PhonePe, Paytm or bank account on the spot.</p>
+ <p className="text-xs text-slate-600">Review the final offer and confirm the payment method before accepting.</p>
  </div>
  </div>
  </section>
@@ -193,12 +193,12 @@ function SellDeadPhonePage() {
  What About Your Personal Data on a Dead Phone?
  </h3>
  <p className="text-slate-600 text-sm leading-relaxed mb-4">
- Many owners fear selling dead phones because they cannot perform a factory reset. At <strong>Revora</strong>, we strictly observe NIST 800-88 hardware sanitization. Non-bootable motherboards have their storage chips electrically grounded or demagnetized in lab facilities, guaranteeing that zero photos, messages, or bank credentials can ever be recovered.
+ If your phone cannot start, you may not be able to reset it. Discuss account removal and data handling with Revora before handing over the device.
  </p>
  <div className="flex flex-wrap gap-4 text-xs font-semibold text-brand-ink">
- <span className="flex items-center gap-1"><CheckCircle2 className="w-3.5 h-3.5 text-brand" /> Physical Destruction Available</span>
- <span className="flex items-center gap-1"><CheckCircle2 className="w-3.5 h-3.5 text-brand" /> Valid Purchase Invoice Provided</span>
- <span className="flex items-center gap-1"><CheckCircle2 className="w-3.5 h-3.5 text-brand" /> Government ID Verified Executives</span>
+ 
+ 
+ 
  </div>
  </div>
  </div>

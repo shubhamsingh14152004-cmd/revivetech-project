@@ -43,13 +43,9 @@ export function SiteFooter() {
           {/* Sell & Buyback */}
           <div className="flex flex-col gap-3">
             <h3 className="text-[13px] font-bold uppercase tracking-wider text-white mb-2">Sell & Buyback</h3>
-            <Link to="/sell-dead-phone" className="text-[14px] text-[#DDF5EA]/90 hover:text-white transition py-1 inline-block focus-ring">Sell a Dead Phone</Link>
-            <Link to="/sell-phone" className="text-[14px] text-[#DDF5EA]/90 hover:text-white transition py-1 inline-block focus-ring">Phone Valuation</Link>
             <Link to="/dead-phone-buyback" className="text-[14px] text-[#DDF5EA]/90 hover:text-white transition py-1 inline-block focus-ring">Dead Phone Buyback</Link>
             <Link to="/sell-dead-phone" className="text-[14px] text-[#DDF5EA]/90 hover:text-white transition py-1 inline-block focus-ring">Sell Dead Phone</Link>
-            <Link to="/dead-phone-buyback" className="text-[14px] text-[#DDF5EA]/90 hover:text-white transition py-1 inline-block focus-ring">Dead Mobile Salvage</Link>
             <Link to="/sell-dead-iphone" className="text-[14px] text-[#DDF5EA]/90 hover:text-white transition py-1 inline-block focus-ring">Sell a Dead iPhone</Link>
-            <Link to="/sell-phone" className="text-[14px] text-[#DDF5EA]/90 hover:text-white transition py-1 inline-block focus-ring">Phone Buyback Prices</Link>
             <Link to="/buyback" className="text-[14px] text-[#DDF5EA]/90 hover:text-white transition py-1 inline-block focus-ring">Enterprise ITAD</Link>
           </div>
 

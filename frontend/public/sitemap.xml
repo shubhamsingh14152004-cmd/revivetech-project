@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.sellrepairphone.org/</loc>
     <changefreq>daily</changefreq>
@@ -212,6 +212,12 @@
   </url>
   <url>
     <loc>https://www.sellrepairphone.org/doorstep-phone-service-video</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.sellrepairphone.org/images/revora-doorstep-video-thumbnail.svg</video:thumbnail_loc>
+      <video:title>Revora doorstep phone handoff animation</video:title>
+      <video:description>A short animation showing a customer handing a phone to a Revora representative at the doorstep.</video:description>
+      <video:content_loc>https://www.sellrepairphone.org/videos/revora-animation.mp4</video:content_loc>
+    </video:video>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
