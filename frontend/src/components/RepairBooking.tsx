@@ -32,12 +32,12 @@ interface RepairIssue {
 }
 
 const REPAIR_ISSUES: RepairIssue[] = [
-  { id: "screen", name: "Screen & OLED", desc: "Original grade HDR panel, water seal.", timeMins: 35 },
-  { id: "battery", name: "Battery Replacement", desc: "High capacity cycle-zero cell.", timeMins: 25 },
-  { id: "water", name: "Liquid Damage", desc: "Ultrasonic wash & component dry-out.", timeMins: 60 },
-  { id: "charging", name: "Charging Port", desc: "Fixes loose port & internal mic lines.", timeMins: 30 },
-  { id: "camera", name: "Rear Camera / Lens", desc: "OIS sensor and glass lens cover.", timeMins: 40 },
-  { id: "motherboard", name: "Logic Board", desc: "Micro-soldering, short circuit trace fix.", timeMins: 90 },
+  { id: "screen", name: "Screen & OLED", desc: "Screen and display assessment.", timeMins: 35 },
+  { id: "battery", name: "Battery Replacement", desc: "Battery health and replacement assessment.", timeMins: 25 },
+  { id: "water", name: "Liquid Damage", desc: "Liquid damage assessment.", timeMins: 60 },
+  { id: "charging", name: "Charging Port", desc: "Charging port and microphone assessment.", timeMins: 30 },
+  { id: "camera", name: "Rear Camera / Lens", desc: "Camera and lens assessment.", timeMins: 40 },
+  { id: "motherboard", name: "Logic Board", desc: "Board fault diagnosis and repair options.", timeMins: 90 },
 ];
 
 const TIME_SLOTS = [
@@ -104,14 +104,7 @@ export function RepairBooking() {
     }
   };
 
-  const calculateEstTime = () => {
-    let totalTime = 0;
-    selectedIssues.forEach((id) => {
-      const issue = REPAIR_ISSUES.find((item) => item.id === id);
-      if (issue) totalTime += issue.timeMins;
-    });
-    return Math.min(totalTime, 90);
-  };
+
 
   const handleBooking = async (e: React.FormEvent): Promise<void> => {
     e.preventDefault();
@@ -139,7 +132,7 @@ export function RepairBooking() {
         customerName: custName.trim(),
         phoneNumber: cleanPhone,
         phoneModel: deviceModel,
-        serviceType: `Certified Repair (${serviceSpeedLabel})`,
+        serviceType: `Repair Enquiry (${serviceSpeedLabel})`,
         problemDescription: `Issues: ${issueNames || "General Diagnostic"} · Preferred Slot: ${selectedDate} at ${selectedTime}`,
         preferredOption: serviceSpeedLabel,
       });
@@ -203,17 +196,17 @@ export function RepairBooking() {
         <div>
           <div className="inline-flex items-center gap-2 rounded-full bg-brand-50 px-4 py-1.5 text-[13px] font-bold text-brand border border-brand-200">
             <Wrench className="h-4 w-4" />
-            Prompt Lab Repair
+            Repair enquiry
           </div>
-          <h3 className="text-2xl md:text-3xl font-bold mt-4 text-ink">Book Certified Repair</h3>
+          <h3 className="text-2xl md:text-3xl font-bold mt-4 text-ink">Request a Repair Quote</h3>
           <p className="text-[15px] text-muted mt-2 max-w-xl leading-relaxed">
-            Tested quality parts, 90-day warranty, transparent pricing.
+            Share your device details to discuss pricing, parts, timing and applicable warranty terms.
           </p>
         </div>
 
         <div className="flex flex-col gap-2 text-[13px] text-muted font-medium">
-          <div className="flex items-center gap-2"><Clock className="h-4 w-4 text-brand" /> Avg. 45-Min Fix</div>
-          <div className="flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-brand" /> 90-Day Warranty</div>
+          <div className="flex items-center gap-2"><Clock className="h-4 w-4 text-brand" /> Timing confirmed after assessment</div>
+          <div className="flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-brand" /> Confirm warranty terms</div>
         </div>
       </div>
 
@@ -302,7 +295,7 @@ export function RepairBooking() {
                     </div>
                     <p className="text-[13px] text-muted line-clamp-2 leading-relaxed">{issue.desc}</p>
                     <div className="flex items-center justify-between mt-3 pt-3 border-t border-line/50 text-[13px] font-medium">
-                      <span className="text-muted">~{issue.timeMins} mins</span>
+                      <span className="text-muted">Ask about timing</span>
                       {isSelected ? (
                         <span className="text-brand font-bold flex items-center gap-1"><Check className="h-4 w-4" /> Selected</span>
                       ) : (
@@ -319,9 +312,9 @@ export function RepairBooking() {
             <label className="block text-[13px] font-bold text-ink mb-3 uppercase tracking-wider">Service Delivery</label>
             <div className="grid grid-cols-3 gap-3">
               {[
-                { id: "express", icon: Building, label: "In-Store Lab", sub: "Ready in 45m" },
-                { id: "van", icon: Truck, label: "Mobile Van", sub: "At Your Door" },
-                { id: "mail", icon: Zap, label: "Mail-In Box", sub: "Prepaid Kit" }
+                { id: "express", icon: Building, label: "In-Store Lab", sub: "Confirm availability" },
+                { id: "van", icon: Truck, label: "Mobile Van", sub: "Ask about availability" },
+                { id: "mail", icon: Zap, label: "Mail-In Box", sub: "Confirm shipping terms" }
               ].map(opt => (
                 <button
                   key={opt.id}
@@ -420,8 +413,8 @@ export function RepairBooking() {
                   <span className="font-bold text-ink">{selectedIssues.map(id => REPAIR_ISSUES.find(i => i.id === id)?.name).filter(Boolean).join(", ")}</span>
                 </div>
                 <div className="flex justify-between text-muted">
-                  <span>Est. Time:</span>
-                  <span className="font-bold text-ink">~{calculateEstTime()} mins</span>
+                  <span>Repair time:</span>
+                  <span className="font-bold text-ink">Confirm with technician</span>
                 </div>
                 <div className="border-t border-line/50 pt-3 mt-1 text-[13px] text-center text-brand font-bold">
                   We will share the quote on WhatsApp
