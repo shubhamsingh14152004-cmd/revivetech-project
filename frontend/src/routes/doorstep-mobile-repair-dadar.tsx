@@ -27,7 +27,7 @@ const LOCAL_FAQS = [
   {
     question: "How does doorstep mobile repair work in Dadar & Lower Parel?",
     answer:
-      "When you book a repair, our verified technician arrives at your home or office in Dadar & Lower Parel carrying genuine OEM-grade replacement parts and diagnostic equipment. Most repairs like screens and batteries are completed right in front of you.",
+      "Contact Revora with your phone model and location to check doorstep repair availability. After an assessment, the team can confirm the repair option, parts, price, and whether the work can be completed at your location.",
   },
   {
     question: "Do you buy phones that will not power on in Dadar & Lower Parel?",
@@ -37,17 +37,17 @@ const LOCAL_FAQS = [
   {
     question: "Is there any visiting or inspection fee in Dadar & Lower Parel?",
     answer:
-      "No! Doorstep pickup and evaluation is completely free across Dadar & Lower Parel and the entire Mumbai Metropolitan Region with zero hidden visiting charges.",
+      "Any visit, pickup, or inspection fee depends on the service arranged. Confirm the total cost with Revora before booking.",
   },
   {
     question: "What happens if I decline the buyback valuation offer?",
     answer:
-      "You have complete freedom to decline. If the verified condition results in an offer that you decline, your phone is returned immediately with zero cancellation fee.",
+      "You can decide whether to accept a buyback offer after the phone is assessed. Ask Revora about any applicable return or cancellation fee before proceeding.",
   },
   {
     question: "What warranty do you offer on repairs in Dadar & Lower Parel?",
     answer:
-      "All replacement screens, batteries, and hardware components come with Revora's official 90-day warranty covering manufacturing defects and touch unresponsiveness.",
+      "Warranty terms depend on the repair and parts used. Confirm the coverage for your specific repair before booking.",
   },
 ];
 
@@ -59,7 +59,7 @@ export const Route = createFileRoute("/doorstep-mobile-repair-dadar")({
       },
       {
         name: "description",
-        content: "Doorstep mobile phone repair & dead phone buyback in Dadar, Shivaji Park & Lower Parel. Free doorstep service, 90-day warranty, and instant payment via UPI.",
+        content: "Doorstep mobile repair and dead phone buyback in Dadar, Shivaji Park and Lower Parel. Contact Revora to check availability, assessment, pricing and repair terms.",
       },
       {
         property: "og:title",
@@ -67,7 +67,7 @@ export const Route = createFileRoute("/doorstep-mobile-repair-dadar")({
       },
       {
         property: "og:description",
-        content: "Doorstep mobile phone repair & dead phone buyback in Dadar, Shivaji Park & Lower Parel. Free doorstep service, 90-day warranty, and instant payment via UPI.",
+        content: "Doorstep mobile repair and dead phone buyback in Dadar, Shivaji Park and Lower Parel. Contact Revora to check availability, assessment, pricing and repair terms.",
       },
       {
         property: "og:url",
@@ -87,7 +87,7 @@ export const Route = createFileRoute("/doorstep-mobile-repair-dadar")({
       },
       {
         name: "twitter:description",
-        content: "Doorstep mobile phone repair & dead phone buyback in Dadar, Shivaji Park & Lower Parel. Free doorstep service, 90-day warranty, and instant payment via UPI.",
+        content: "Doorstep mobile repair and dead phone buyback in Dadar, Shivaji Park and Lower Parel. Contact Revora to check availability, assessment, pricing and repair terms.",
       },
       {
         name: "twitter:image",
@@ -102,7 +102,7 @@ export const Route = createFileRoute("/doorstep-mobile-repair-dadar")({
 function LocalityPage() {
   const serviceSchema = getServiceSchema({
     name: "Doorstep Mobile Repair & Buyback in Dadar & Lower Parel",
-    description: "Doorstep mobile phone repair & dead phone buyback in Dadar, Shivaji Park & Lower Parel. Free doorstep service, 90-day warranty, and instant payment via UPI.",
+    description: "Doorstep mobile repair and dead phone buyback in Dadar, Shivaji Park and Lower Parel. Contact Revora to check availability, assessment, pricing and repair terms.",
     category: "https://schema.org/MobilePhoneRepairService",
     url: `${SITE_URL}/doorstep-mobile-repair-dadar`,
   });
@@ -142,7 +142,7 @@ function LocalityPage() {
             <div className="lg:col-span-7 space-y-5">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-tint border border-brand/30 text-brand-ink text-xs font-semibold">
                 <MapPin className="w-3.5 h-3.5 text-brand" />
-                <span>Verified Service Hub • Dadar & Lower Parel</span>
+                <span>Doorstep service area • Dadar & Lower Parel</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-ink tracking-tight leading-tight">
@@ -184,19 +184,19 @@ function LocalityPage() {
               <ul className="space-y-3 text-sm text-muted">
                 <li className="flex items-start gap-2.5">
                   <ShieldCheck className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                  <span><strong>90-Day Warranty:</strong> Tested OEM-grade replacement displays, batteries, and charging ports.</span>
+                  <span><strong>Repair terms:</strong> Ask about available parts and warranty coverage for your device.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Truck className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                  <span><strong>Zero Visiting Fee:</strong> Doorstep pickup and evaluation has zero hidden charges.</span>
+                  <span><strong>Fees:</strong> Confirm any visit, pickup, or inspection fee before booking.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                  <span><strong>Instant UPI Payment:</strong> Ask about buyback for phones that will not power on. We will confirm any offer and payment details before you proceed.</span>
+                  <span><strong>Dead phone buyback:</strong> Share your phone model and location to ask about assessment and payment options.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Wrench className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                  <span><strong>Zero-Fee Decline:</strong> If you decline our buyback offer, your device is returned with no fee.</span>
+                  <span><strong>Buyback decision:</strong> Confirm any applicable return or cancellation fee before accepting an assessment.</span>
                 </li>
               </ul>
             </div>
