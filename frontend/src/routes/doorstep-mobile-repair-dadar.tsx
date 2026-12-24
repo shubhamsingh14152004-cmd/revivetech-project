@@ -67,7 +67,7 @@ export const Route = createFileRoute("/doorstep-mobile-repair-dadar")({
       },
       {
         property: "og:description",
-        content: "Doorstep mobile phone repair & dead phone buyback in Dadar, Shivaji Park & Lower Parel. Free doorstep service, 90-day warranty, and instant payment via UPI.",
+        content: "Doorstep mobile repair and dead phone buyback in Dadar, Shivaji Park and Lower Parel. Contact Revora to check availability, assessment, pricing and repair terms.",
       },
       {
         property: "og:url",
@@ -87,7 +87,7 @@ export const Route = createFileRoute("/doorstep-mobile-repair-dadar")({
       },
       {
         name: "twitter:description",
-        content: "Doorstep mobile phone repair & dead phone buyback in Dadar, Shivaji Park & Lower Parel. Free doorstep service, 90-day warranty, and instant payment via UPI.",
+        content: "Doorstep mobile repair and dead phone buyback in Dadar, Shivaji Park and Lower Parel. Contact Revora to check availability, assessment, pricing and repair terms.",
       },
       {
         name: "twitter:image",
@@ -102,7 +102,7 @@ export const Route = createFileRoute("/doorstep-mobile-repair-dadar")({
 function LocalityPage() {
   const serviceSchema = getServiceSchema({
     name: "Doorstep Mobile Repair & Buyback in Dadar & Lower Parel",
-    description: "Doorstep mobile phone repair & dead phone buyback in Dadar, Shivaji Park & Lower Parel. Free doorstep service, 90-day warranty, and instant payment via UPI.",
+    description: "Doorstep mobile repair and dead phone buyback in Dadar, Shivaji Park and Lower Parel. Contact Revora to check availability, assessment, pricing and repair terms.",
     category: "https://schema.org/MobilePhoneRepairService",
     url: `${SITE_URL}/doorstep-mobile-repair-dadar`,
   });
