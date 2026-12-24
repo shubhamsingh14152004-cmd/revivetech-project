@@ -9,11 +9,7 @@ import {
   ShieldCheck,
   CheckCircle2,
 } from "lucide-react";
-import {
-  testimonials,
-  pendingCustomers,
-  Testimonial,
-} from "../content/testimonials";
+import { testimonials, Testimonial } from "../content/testimonials";
 import { waHref } from "../lib/whatsapp";
 
 interface CustomerReviewSliderProps {
@@ -295,19 +291,6 @@ export function CustomerReviewSlider({
 
         {/* Section Footer: Remaining Customer Registry Preservation & Review Submission CTA */}
         <div className="mt-10 pt-6 border-t border-line flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-          <div className="text-xs text-muted max-w-xl">
-            <p>
-              Customer registry: Feedback from{" "}
-              {pendingCustomers.map((c, i) => (
-                <span key={c.name} className="font-semibold text-ink">
-                  {c.name}
-                  {i < pendingCustomers.length - 1 ? " and " : ""}
-                </span>
-              ))}{" "}
-              is awaiting authorization and will receive dedicated slides upon verification.
-            </p>
-          </div>
-
           <a
             href={waHref(
               "Hi Revora, I recently had my phone serviced and would like to share my customer feedback."
