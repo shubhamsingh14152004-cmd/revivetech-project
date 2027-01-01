@@ -9,10 +9,10 @@ import { siteConfig } from "../config/siteConfig";
 export const Route = createFileRoute("/fix-or-sell")({
   head: () => ({
     meta: [
-      { title: "Should I Fix or Sell My Broken Phone? | Revora" },
-      { name: "description", content: "Compare the real costs of high-grade OEM screen replacement versus purchasing a brand new smartphone. Make the mathematically superior choice." },
-      { property: "og:title", content: "Should I Fix or Sell My Broken Phone? | Revora" },
-      { property: "og:description", content: "Compare the real costs of high-grade OEM screen replacement versus purchasing a brand new smartphone." },
+      { title: "Fix or Sell a Broken Phone? Repair Guide | Revora" },
+      { name: "description", content: "Compare a phone repair estimate with the value of a working device. Learn what to check before repairing or selling a phone." },
+      { property: "og:title", content: "Fix or Sell a Broken Phone? Repair Guide | Revora" },
+      { property: "og:description", content: "Compare repair costs, device condition and buyback eligibility before deciding what to do with a broken phone." },
       { property: "og:url", content: `${SITE_URL}/fix-or-sell` },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -58,28 +58,28 @@ function FixOrSellPage() {
           </h1>
 
           <p className="text-[16px] md:text-[18px] text-ink leading-relaxed font-medium bg-brand-50 border border-brand-200 p-6 rounded-2xl mb-10">
-            The decision to repair or sell depends on <strong>depreciation math</strong>. Replacing an AMOLED or OLED panel on a 1-to-2-year-old device restores full usability for a fraction of the cost of a new phone. However, if the logic board is severely crushed, selling it to <strong>Revora</strong> for salvage parts is often the smarter financial move.
+            Repair can make sense when the fault is understood and the estimated cost fits your budget. If the phone will not power on, you can also ask Revora about buyback assessment. Compare the repair estimate, the value of a working phone and how long you plan to keep it.
           </p>
 
           <div className="mb-10 overflow-hidden rounded-2xl border border-line bg-white shadow-sm">
             <table className="w-full text-left text-[14px] md:text-[15px]">
               <tbody>
                 <tr className="border-b border-line"><th className="bg-background py-4 px-6 w-1/3 font-bold text-ink">When to Repair</th><td className="py-4 px-6 text-muted">Screen damage, battery degradation, broken cameras, charging ports.</td></tr>
-                <tr className="border-b border-line"><th className="bg-background py-4 px-6 font-bold text-ink">When to Sell</th><td className="py-4 px-6 text-muted">Motherboard destroyed, repair cost exceeds 50% of phone's current resale value.</td></tr>
+                <tr className="border-b border-line"><th className="bg-background py-4 px-6 font-bold text-ink">When to Sell</th><td className="py-4 px-6 text-muted">Phone will not power on and the repair estimate is too high for your needs. Ask about buyback eligibility.</td></tr>
                 <tr className="border-b border-line"><th className="bg-background py-4 px-6 font-bold text-ink">Repair Timeline</th><td className="py-4 px-6 text-muted">Prompt service upon inspection</td></tr>
-                <tr><th className="bg-background py-4 px-6 font-bold text-ink">Payout Timeline</th><td className="py-4 px-6 text-muted">Paid by UPI after inspection</td></tr>
+                <tr><th className="bg-background py-4 px-6 font-bold text-ink">Payout Timeline</th><td className="py-4 px-6 text-muted">Confirm any buyback offer and payment terms before handover</td></tr>
               </tbody>
             </table>
           </div>
 
-          <h2 className="text-2xl font-bold text-ink mb-6">Depreciation Truths</h2>
+          <h2 className="text-2xl font-bold text-ink mb-6">Compare the repair estimate</h2>
           <p className="text-[15px] md:text-[16px] text-muted leading-relaxed mb-6">
-            A flagship phone depreciates significantly the moment the seal is opened. When you buy a brand new phone to replace a repairable defect, you absorb a large initial depreciation hit all over again. In contrast, replacing the broken component with a high-grade screen protects your existing investment. Always ensure your repair center installs grade-A panels that preserve refresh rates, true color calibration, and in-display fingerprint sensitivity.
+            Ask which part needs replacing, what the total estimate includes and whether the part supports features such as fingerprint recognition. Compare the estimate with the cost of a suitable replacement phone and consider the condition of the battery and other components.
           </p>
 
-          <h2 className="text-2xl font-bold text-ink mb-6">The 50% Rule</h2>
+          <h2 className="text-2xl font-bold text-ink mb-6">When a phone will not turn on</h2>
           <p className="text-[15px] md:text-[16px] text-muted leading-relaxed mb-6">
-            Our technicians recommend the 50% rule: If the total cost to repair your broken phone exceeds 50% of the phone's current market value (if it were working perfectly), you should sell it. Otherwise, repairing is the mathematically superior choice.
+            A black screen can have several causes, so ask for an assessment before deciding. Revora accepts buyback enquiries for phones that will not power on. If the device still starts, discuss repair options instead.
           </p>
 
           <h2 className="text-2xl font-bold text-ink mb-6">Device Replacement Considerations</h2>
@@ -90,7 +90,7 @@ function FixOrSellPage() {
           <div className="mt-12 p-6 md:p-8 rounded-3xl bg-brand hover:bg-brand-600 transition text-white shadow-sm flex flex-col sm:flex-row items-center justify-between gap-6">
             <div>
               <h3 className="text-xl font-bold mb-2">Check the repair cost now</h3>
-              <p className="text-[14px] text-white/90">Get a transparent quote in 10 seconds.</p>
+              <p className="text-[14px] text-white/90">Share your model, symptoms and locality to discuss an assessment.</p>
             </div>
             <Link to="/repair" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-ink font-bold text-[15px] transition focus-ring shadow-sm whitespace-nowrap">
               <Wrench className="w-5 h-5 text-brand" /> Repair Estimator
@@ -98,7 +98,7 @@ function FixOrSellPage() {
           </div>
 
           <div className="text-[13px] text-muted border-t border-line pt-6 mt-12 flex justify-between items-center">
-            <span>Last updated: October 2026.</span>
+            <span>Repair and buyback guidance</span>
             <Link to="/blog" className="font-bold text-brand hover:underline p-2 -m-2">Back to Guides</Link>
           </div>
         </article>
