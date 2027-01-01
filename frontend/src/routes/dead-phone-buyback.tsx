@@ -37,7 +37,7 @@ export const Route = createFileRoute("/dead-phone-buyback")({
  head: () => ({
  meta: [
  {
- title:"Dead Mobile Device Salvage & Recycling Buyback Program | Revora",
+ title:"Dead Phone Buyback in Mumbai | Revora",
  },
  {
  name:"description",
@@ -46,7 +46,7 @@ export const Route = createFileRoute("/dead-phone-buyback")({
  },
  {
  property:"og:title",
- content:"Dead Mobile Device Salvage & Recycling Buyback Program | Revora",
+ content:"Dead Phone Buyback in Mumbai | Revora",
  },
  {
  property:"og:description",
@@ -117,9 +117,9 @@ function DeadPhoneBuybackPage() {
  </div>
 
  <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-ink tracking-tight leading-tight">
- Dead Smartphone Salvage &{""}
+ Dead Phone
  <span className="text-brand">
- Component Buyback Program
+ Buyback in Mumbai
  </span>
  </h1>
 
@@ -172,14 +172,14 @@ function DeadPhoneBuybackPage() {
  <div className="bg-background p-6 rounded-2xl border border-line">
  <h3 className="text-base font-bold text-ink mb-2">Phone Won't Turn On</h3>
  <p className="text-xs text-slate-600 leading-relaxed">
- Complete sudden death, black screen, or burned motherboard. We salvage cameras, battery coils, and chassis brackets.
+ If the phone will not power on, share the model and symptoms. A black screen may have several causes, so ask about assessment before handover.
  </p>
  </div>
 
  <div className="bg-background p-6 rounded-2xl border border-line">
  <h3 className="text-base font-bold text-ink mb-2">Water Damaged Mobiles</h3>
  <p className="text-xs text-slate-600 leading-relaxed">
- Dropped in water, pool, or rain. Even with severe corrosion, silicon raw materials are responsibly recycled.
+ If liquid exposure left the phone unable to start, describe what happened when you enquire. Assessment and any offer depend on its condition.
  </p>
  </div>
 
