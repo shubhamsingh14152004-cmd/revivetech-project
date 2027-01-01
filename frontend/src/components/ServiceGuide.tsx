@@ -8,6 +8,9 @@ const services = [
   { to: "/sell-dead-phone", title: "Sell a dead phone", description: "Check buyback eligibility and share your device details for assessment." },
   { to: "/phone-repair-navi-mumbai", title: "Repair in Navi Mumbai", description: "Check local repair availability before booking." },
   { to: "/phone-repair-thane", title: "Repair in Thane", description: "Check service coverage and discuss your phone's symptoms." },
+  { to: "/xiaomi-repair", title: "Xiaomi, Redmi and POCO repair", description: "Discuss screen, battery, charging and startup issues." },
+  { to: "/dead-phone-buyback", title: "Dead phone buyback", description: "Ask about an assessment for a phone that will not power on." },
+  { to: "/fix-or-sell", title: "Repair or sell a broken phone", description: "Compare repair costs and buyback eligibility before deciding." },
 ] as const;
 
 export function ServiceGuide() {
