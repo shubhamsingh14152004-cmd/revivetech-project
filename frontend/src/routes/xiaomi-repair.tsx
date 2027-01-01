@@ -23,86 +23,38 @@ import {
 import heroPhone from"../assets/hero-phone.jpg";
 
 const XIAOMI_SERVICES = [
- {
- title:"120W HyperCharge Charging Sub-Board",
- desc:"Original charging dock replacement supporting 67W and 120W HyperCharge with dual-charge pumps and safety temperature sensors.",
- time:"30 - 45 Mins",
- warranty:"90-Day Priority Warranty",
- },
- {
- title:"POCO & Redmi CPU Reballing (Sudden Death Fix)",
- desc:"Specialized micro-BGA reballing for POCO X3, X3 Pro, and Redmi Note devices suffering from sudden black screen reboot loops.",
- time:"Prompt Service / 24h",
- warranty:"90-Day Priority Warranty",
- },
- {
- title:"AMOLED / DotDisplay Screen Replacement",
- desc:"120Hz AMOLED panels with accurate colors, high brightness, and functional in-display fingerprint and touch digitizer calibration.",
- time:"30 - 45 Mins",
- warranty:"90-Day Priority Warranty",
- },
- {
- title:"High-Capacity Battery Replacement",
- desc:"Brand new high-density lithium polymer battery cells matching factory 5000mAh+ capacity with zero fast-drain issues.",
- time:"30 Mins",
- warranty:"90-Day Priority Warranty",
- },
- {
- title:"Camera Glass & Sensor Replacement",
- desc:"glass rear camera lens replacement and 108MP / 200MP sensor swap for blurry photos and broken glass.",
- time:"30 Mins",
- warranty:"90-Day Priority Warranty",
- },
- {
- title:"MIUI / HyperOS Restart Loop Fix",
- desc:"Motherboard PMIC and eMMC / UFS flash storage repair for devices stuck on the Mi or HyperOS boot logo.",
- time:"Prompt Service upon diagnosis",
- warranty:"90-Day Priority Warranty",
- },
+ { title: "Screen and touch assessment", desc: "For cracked glass, display lines or touch problems, share the exact model and whether the image still appears. Display options depend on the model." },
+ { title: "Battery and charging assessment", desc: "If your Redmi, POCO or Xiaomi phone drains quickly or charges intermittently, describe the symptoms and charger used. An assessment can help identify the cause." },
+ { title: "Restart loops and phones that will not start", desc: "A phone stuck on the logo or showing a black screen can have several causes. Discuss assessment options before deciding on board level work." },
+ { title: "Camera problems", desc: "For blurry images or damaged camera glass, describe whether the camera app works and whether the lens cover is cracked." },
 ];
 
 const FAQS = [
- {
- question:"How do you fix POCO X3 Pro sudden death / motherboard dead issue?",
- answer:
-"Sudden death on POCO X3 and Redmi Note series is typically caused by micro-cracking in the lead-free solder balls underneath the dual-stacked CPU and RAM due to thermal cycling. Our technicians remove, clean, and reball the processor with high-silver solder, permanently resolving the issue with a 90-day warranty.",
- },
- {
- question:"Will 67W or 120W HyperCharge still work after charging port replacement?",
- answer:
-"Yes. We install OEM charging sub-boards featuring certified charge IC controllers so your Xiaomi or Redmi phone continues charging at full 67W or 120W speeds.",
- },
- {
- question:"Do you repair both Redmi and POCO phones?",
- answer:
-"Yes! Revora provides comprehensive lab hardware and motherboard repair for all Xiaomi, Redmi, and POCO smartphones.",
- },
- {
- question:"What warranty do you provide on Xiaomi repairs?",
- answer:
-"Every Xiaomi repair includes Revora's 90-Day Priority Warranty covering touch accuracy, display performance, and parts integrity.",
- },
+ { question: "Can a POCO phone that will not turn on be repaired?", answer: "A black screen can come from the display, battery, charging circuit or main board. Share the model and symptoms with Revora to discuss an assessment before choosing a repair." },
+ { question: "Will fast charging work after a charging port repair?", answer: "Fast charging depends on the model, charger, cable and the parts used. Ask about compatibility and testing for your specific device before approving the repair." },
+ { question: "Can I request Redmi or POCO repairs in Mumbai?", answer: "Revora accepts repair enquiries for Xiaomi, Redmi and POCO phones in Mumbai, Navi Mumbai and Thane. Share your locality to confirm assessment and doorstep availability." },
+ { question: "How much does Xiaomi phone repair cost?", answer: "The estimate depends on the model, fault and available parts. Share your model and symptoms to discuss an assessment, the expected cost and any warranty terms before booking." },
 ];
 
 export const Route = createFileRoute("/xiaomi-repair")({
  head: () => ({
  meta: [
  {
- title:"Xiaomi, Redmi & POCO Repair Near Me — CPU Reball & Screen Fix | Revora",
+ title:"Xiaomi, Redmi & POCO Repair in Mumbai | Revora",
  },
  {
  name:"description",
  content:
-"Expert Xiaomi, Redmi & POCO phone repair. POCO X3 CPU reballing, AMOLED screen replacement, 120W HyperCharge port & battery swap. 90-day warranty & doorstep service.",
+"Ask Revora about Xiaomi, Redmi and POCO phone repair in Mumbai, Navi Mumbai and Thane. Discuss screen, battery, charging and startup issues.",
  },
  {
  property:"og:title",
- content:"Xiaomi, Redmi & POCO Repair Near Me — CPU Reball & Screen Fix | Revora",
+ content:"Xiaomi, Redmi & POCO Repair in Mumbai | Revora",
  },
  {
  property:"og:description",
  content:
-"Specialized repair for Xiaomi, Redmi & POCO. Sudden death CPU reballing, AMOLED display replacement, and 90-day warranty.",
+"Explore Xiaomi, Redmi and POCO repair assessments in Mumbai. Share your model and symptoms to discuss options.",
  },
  {
  property:"og:url",
@@ -132,7 +84,7 @@ function XiaomiRepairPage() {
  const serviceSchema = getServiceSchema({
  name:"Xiaomi, Redmi & POCO Smartphone Repair",
  description:
-"lab repair services for Xiaomi, Redmi, and POCO smartphones including CPU BGA reballing, AMOLED display replacement, and HyperCharge charging docks.",
+"Repair assessments for Xiaomi, Redmi and POCO smartphones with screen, battery, charging or startup issues in Mumbai, Navi Mumbai and Thane.",
  serviceType:"Xiaomi Mobile Repair",
  url: `${SITE_URL}/xiaomi-repair`,
  });
@@ -165,7 +117,7 @@ function XiaomiRepairPage() {
  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-tint border border-brand/30 text-brand-ink text-xs font-semibold mb-6">
  <Sparkles className="w-3.5 h-3.5 text-brand" />
- POCO & Redmi CPU Reball Specialists • 120W HyperCharge Ready
+ Xiaomi, Redmi and POCO • Mumbai region
  </div>
 
  <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-ink tracking-tight leading-tight">
@@ -176,7 +128,7 @@ function XiaomiRepairPage() {
  </h1>
 
  <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed">
- Facing POCO sudden death, Redmi restart loops, or a cracked DotDisplay? Revora provides lab motherboard micro-soldering, CPU reballing, and display replacement with 90-day warranty coverage.
+ For a cracked screen, charging issue or phone that will not start, share your model and symptoms with Revora. We can discuss assessment options and repair terms for Mumbai, Navi Mumbai and Thane.
  </p>
 
  <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
@@ -199,15 +151,15 @@ function XiaomiRepairPage() {
  <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm text-slate-600">
  <div className="flex items-center gap-2">
  <Clock className="w-4 h-4 text-brand" />
- <span>30-45 Minute Express Turnaround</span>
+ <span>Assessment before repair</span>
  </div>
  <div className="flex items-center gap-2">
  <ShieldCheck className="w-4 h-4 text-brand" />
- <span>90-Day Priority Warranty</span>
+ <span>Confirm warranty terms</span>
  </div>
  <div className="flex items-center gap-2">
  <CheckCircle2 className="w-4 h-4 text-brand" />
- <span>Free Doorstep Collection</span>
+ <span>Ask about doorstep availability</span>
  </div>
  </div>
  </div>
@@ -217,10 +169,10 @@ function XiaomiRepairPage() {
  <section className="py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
  <div className="text-center max-w-2xl mx-auto mb-12">
  <h2 className="text-2xl sm:text-3xl font-bold text-ink">
- Xiaomi & Redmi Specialized Services
+ Xiaomi, Redmi and POCO repair options
  </h2>
  <p className="text-slate-500 text-sm mt-2">
- From CPU micro-BGA reballing to OEM AMOLED screen assemblies.
+ The right repair depends on your model and the cause of the problem.
  </p>
  </div>
 
@@ -236,7 +188,7 @@ function XiaomiRepairPage() {
  <Cpu className="w-5 h-5" />
  </div>
  <span className="text-xs px-2.5 py-1 rounded-full bg-brand-tint text-brand-ink border border-brand/30 font-medium">
- {srv.time}
+ Assessment
  </span>
  </div>
  <h3 className="text-lg font-bold text-ink mb-2">{srv.title}</h3>
@@ -245,7 +197,7 @@ function XiaomiRepairPage() {
  </p>
  </div>
  <div className="mt-6 pt-4 border-t border-line flex items-center justify-between">
- <span className="text-xs text-brand font-semibold">{srv.warranty}</span>
+ <span className="text-xs text-brand font-semibold">Confirm terms</span>
  <Link
  to="/repair"
  className="text-xs font-semibold text-brand hover:text-brand-ink flex items-center gap-1"
